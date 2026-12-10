@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "lastmod": "node scripts/lastmod.mjs",
+    "prebuild": "node scripts/lastmod.mjs",
     "build": "next build",
     "start": "next start"
   },

@@ -5,7 +5,7 @@ import Script from "next/script";
 import HeaderNav from "@/components/HeaderNav";
 import ServiceWorker from "@/components/ServiceWorker";
 import {
-  GA_ID,
+  GOOGLE_TAG_ID,
   GOOGLE_SITE_VERIFICATION,
   SHORT_NAME,
   SITE_DESCRIPTION,
@@ -57,11 +57,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </span>
         </footer>
         <ServiceWorker />
-        {GA_ID ? (
+        {GOOGLE_TAG_ID ? (
           <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />
-            <Script id="gtag" strategy="lazyOnload">
-              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${GA_ID}");`}
+            <Script
+              src={`https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="gtag" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`}
             </Script>
           </>
         ) : null}

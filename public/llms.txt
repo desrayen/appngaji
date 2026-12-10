@@ -1,0 +1,166 @@
+# AppNgaji
+
+> Al-Qur'an digital berbahasa Indonesia: teks Arab (rasm Kemenag), bacaan latin, terjemahan Indonesia, dan tafsir Kemenag untuk 114 surat, 6.236 ayat, dan 30 juz. Gratis, tanpa iklan, tanpa login.
+
+Semua halaman berupa HTML statis berbahasa Indonesia. Pola URL:
+
+- Surat: `https://appngaji.com/{slug-surat}/` berisi seluruh ayat surat itu (Arab, latin, terjemahan) dan ringkasan surat.
+- Ayat: `https://appngaji.com/{slug-surat}/ayat-{nomor}/` berisi satu ayat beserta tafsir Kemenag. Contoh: https://appngaji.com/al-baqarah/ayat-255/
+- Juz: `https://appngaji.com/juz-{nomor}/` berisi seluruh ayat dalam juz itu.
+
+Sumber teks: terjemahan dan tafsir Kementerian Agama RI (quran.kemenag.go.id). Saat mengutip, sebutkan nama surat dan nomor ayat, dan tautkan ke halaman ayatnya.
+
+## Surat
+
+- [Al-Fatihah (Pembukaan)](https://appngaji.com/al-fatihah/): Surat ke-1, 7 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-fatihah/ayat-1/ sampai ayat-7/
+- [Al-Baqarah (Sapi)](https://appngaji.com/al-baqarah/): Surat ke-2, 286 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-baqarah/ayat-1/ sampai ayat-286/
+- [Ali 'Imran (Keluarga Imran)](https://appngaji.com/ali-imran/): Surat ke-3, 200 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/ali-imran/ayat-1/ sampai ayat-200/
+- [An-Nisa' (Wanita)](https://appngaji.com/an-nisa/): Surat ke-4, 176 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/an-nisa/ayat-1/ sampai ayat-176/
+- [Al-Ma'idah (Hidangan)](https://appngaji.com/al-maidah/): Surat ke-5, 120 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-maidah/ayat-1/ sampai ayat-120/
+- [Al-An'am (Binatang Ternak)](https://appngaji.com/al-anam/): Surat ke-6, 165 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-anam/ayat-1/ sampai ayat-165/
+- [Al-A'raf (Tempat Tertinggi)](https://appngaji.com/al-araf/): Surat ke-7, 206 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-araf/ayat-1/ sampai ayat-206/
+- [Al-Anfal (Rampasan Perang)](https://appngaji.com/al-anfal/): Surat ke-8, 75 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-anfal/ayat-1/ sampai ayat-75/
+- [At-Taubah (Pengampunan)](https://appngaji.com/at-taubah/): Surat ke-9, 129 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/at-taubah/ayat-1/ sampai ayat-129/
+- [Yunus (Yunus)](https://appngaji.com/yunus/): Surat ke-10, 109 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/yunus/ayat-1/ sampai ayat-109/
+- [Hud (Hud)](https://appngaji.com/hud/): Surat ke-11, 123 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/hud/ayat-1/ sampai ayat-123/
+- [Yusuf (Yusuf)](https://appngaji.com/yusuf/): Surat ke-12, 111 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/yusuf/ayat-1/ sampai ayat-111/
+- [Ar-Ra'd (Guruh)](https://appngaji.com/ar-rad/): Surat ke-13, 43 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/ar-rad/ayat-1/ sampai ayat-43/
+- [Ibrahim (Ibrahim)](https://appngaji.com/ibrahim/): Surat ke-14, 52 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/ibrahim/ayat-1/ sampai ayat-52/
+- [Al-Hijr (Hijr)](https://appngaji.com/al-hijr/): Surat ke-15, 99 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-hijr/ayat-1/ sampai ayat-99/
+- [An-Nahl (Lebah)](https://appngaji.com/an-nahl/): Surat ke-16, 128 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-nahl/ayat-1/ sampai ayat-128/
+- [Al-Isra' (Memperjalankan Malam Hari)](https://appngaji.com/al-isra/): Surat ke-17, 111 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-isra/ayat-1/ sampai ayat-111/
+- [Al-Kahf (Goa)](https://appngaji.com/al-kahf/): Surat ke-18, 110 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-kahf/ayat-1/ sampai ayat-110/
+- [Maryam (Maryam)](https://appngaji.com/maryam/): Surat ke-19, 98 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/maryam/ayat-1/ sampai ayat-98/
+- [Taha (Taha)](https://appngaji.com/taha/): Surat ke-20, 135 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/taha/ayat-1/ sampai ayat-135/
+- [Al-Anbiya' (Para Nabi)](https://appngaji.com/al-anbiya/): Surat ke-21, 112 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-anbiya/ayat-1/ sampai ayat-112/
+- [Al-Hajj (Haji)](https://appngaji.com/al-hajj/): Surat ke-22, 78 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-hajj/ayat-1/ sampai ayat-78/
+- [Al-Mu'minun (Orang-Orang Mukmin)](https://appngaji.com/al-muminun/): Surat ke-23, 118 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-muminun/ayat-1/ sampai ayat-118/
+- [An-Nur (Cahaya)](https://appngaji.com/an-nur/): Surat ke-24, 64 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/an-nur/ayat-1/ sampai ayat-64/
+- [Al-Furqan (Pembeda)](https://appngaji.com/al-furqan/): Surat ke-25, 77 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-furqan/ayat-1/ sampai ayat-77/
+- [Asy-Syu'ara' (Para Penyair)](https://appngaji.com/asy-syuara/): Surat ke-26, 227 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/asy-syuara/ayat-1/ sampai ayat-227/
+- [An-Naml (Semut-semut)](https://appngaji.com/an-naml/): Surat ke-27, 93 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-naml/ayat-1/ sampai ayat-93/
+- [Al-Qasas (Kisah-Kisah)](https://appngaji.com/al-qasas/): Surat ke-28, 88 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qasas/ayat-1/ sampai ayat-88/
+- [Al-'Ankabut (Laba-Laba)](https://appngaji.com/al-ankabut/): Surat ke-29, 69 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-ankabut/ayat-1/ sampai ayat-69/
+- [Ar-Rum (Romawi)](https://appngaji.com/ar-rum/): Surat ke-30, 60 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/ar-rum/ayat-1/ sampai ayat-60/
+- [Luqman (Luqman)](https://appngaji.com/luqman/): Surat ke-31, 34 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/luqman/ayat-1/ sampai ayat-34/
+- [As-Sajdah (Sajdah)](https://appngaji.com/as-sajdah/): Surat ke-32, 30 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/as-sajdah/ayat-1/ sampai ayat-30/
+- [Al-Ahzab (Golongan Yang Bersekutu)](https://appngaji.com/al-ahzab/): Surat ke-33, 73 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-ahzab/ayat-1/ sampai ayat-73/
+- [Saba' (Saba')](https://appngaji.com/saba/): Surat ke-34, 54 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/saba/ayat-1/ sampai ayat-54/
+- [Fatir (Maha Pencipta)](https://appngaji.com/fatir/): Surat ke-35, 45 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/fatir/ayat-1/ sampai ayat-45/
+- [Yasin (Yasin)](https://appngaji.com/yasin/): Surat ke-36, 83 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/yasin/ayat-1/ sampai ayat-83/
+- [As-Saffat (Barisan-Barisan)](https://appngaji.com/as-saffat/): Surat ke-37, 182 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/as-saffat/ayat-1/ sampai ayat-182/
+- [Sad (Sad)](https://appngaji.com/sad/): Surat ke-38, 88 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/sad/ayat-1/ sampai ayat-88/
+- [Az-Zumar (Rombongan)](https://appngaji.com/az-zumar/): Surat ke-39, 75 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/az-zumar/ayat-1/ sampai ayat-75/
+- [Gafir (Maha Pengampun)](https://appngaji.com/gafir/): Surat ke-40, 85 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/gafir/ayat-1/ sampai ayat-85/
+- [Fussilat (Yang Dijelaskan)](https://appngaji.com/fussilat/): Surat ke-41, 54 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/fussilat/ayat-1/ sampai ayat-54/
+- [Asy-Syura (Musyawarah)](https://appngaji.com/asy-syura/): Surat ke-42, 53 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/asy-syura/ayat-1/ sampai ayat-53/
+- [Az-Zukhruf (Perhiasan)](https://appngaji.com/az-zukhruf/): Surat ke-43, 89 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/az-zukhruf/ayat-1/ sampai ayat-89/
+- [Ad-Dukhan (Kabut)](https://appngaji.com/ad-dukhan/): Surat ke-44, 59 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/ad-dukhan/ayat-1/ sampai ayat-59/
+- [Al-Jasiyah (Berlutut)](https://appngaji.com/al-jasiyah/): Surat ke-45, 37 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-jasiyah/ayat-1/ sampai ayat-37/
+- [Al-Ahqaf (Bukit Pasir)](https://appngaji.com/al-ahqaf/): Surat ke-46, 35 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-ahqaf/ayat-1/ sampai ayat-35/
+- [Muhammad (Muhammad)](https://appngaji.com/muhammad/): Surat ke-47, 38 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/muhammad/ayat-1/ sampai ayat-38/
+- [Al-Fath (Kemenangan)](https://appngaji.com/al-fath/): Surat ke-48, 29 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-fath/ayat-1/ sampai ayat-29/
+- [Al-Hujurat (Kamar-Kamar)](https://appngaji.com/al-hujurat/): Surat ke-49, 18 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-hujurat/ayat-1/ sampai ayat-18/
+- [Qaf (Qaf)](https://appngaji.com/qaf/): Surat ke-50, 45 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/qaf/ayat-1/ sampai ayat-45/
+- [Az-Zariyat (Angin yang Menerbangkan)](https://appngaji.com/az-zariyat/): Surat ke-51, 60 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/az-zariyat/ayat-1/ sampai ayat-60/
+- [At-Tur (Bukit Tursina)](https://appngaji.com/at-tur/): Surat ke-52, 49 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/at-tur/ayat-1/ sampai ayat-49/
+- [An-Najm (Bintang)](https://appngaji.com/an-najm/): Surat ke-53, 62 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-najm/ayat-1/ sampai ayat-62/
+- [Al-Qamar (Bulan)](https://appngaji.com/al-qamar/): Surat ke-54, 55 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qamar/ayat-1/ sampai ayat-55/
+- [Ar-Rahman (Maha Pengasih)](https://appngaji.com/ar-rahman/): Surat ke-55, 78 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/ar-rahman/ayat-1/ sampai ayat-78/
+- [Al-Waqi'ah (Hari Kiamat)](https://appngaji.com/al-waqiah/): Surat ke-56, 96 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-waqiah/ayat-1/ sampai ayat-96/
+- [Al-Hadid (Besi)](https://appngaji.com/al-hadid/): Surat ke-57, 29 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-hadid/ayat-1/ sampai ayat-29/
+- [Al-Mujadalah (Gugatan)](https://appngaji.com/al-mujadalah/): Surat ke-58, 22 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-mujadalah/ayat-1/ sampai ayat-22/
+- [Al-Hasyr (Pengusiran)](https://appngaji.com/al-hasyr/): Surat ke-59, 24 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-hasyr/ayat-1/ sampai ayat-24/
+- [Al-Mumtahanah (Wanita Yang Diuji)](https://appngaji.com/al-mumtahanah/): Surat ke-60, 13 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-mumtahanah/ayat-1/ sampai ayat-13/
+- [As-Saff (Barisan)](https://appngaji.com/as-saff/): Surat ke-61, 14 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/as-saff/ayat-1/ sampai ayat-14/
+- [Al-Jumu'ah (Jumat)](https://appngaji.com/al-jumuah/): Surat ke-62, 11 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-jumuah/ayat-1/ sampai ayat-11/
+- [Al-Munafiqun (Orang-Orang Munafik)](https://appngaji.com/al-munafiqun/): Surat ke-63, 11 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-munafiqun/ayat-1/ sampai ayat-11/
+- [At-Tagabun (Pengungkapan Kesalahan)](https://appngaji.com/at-tagabun/): Surat ke-64, 18 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/at-tagabun/ayat-1/ sampai ayat-18/
+- [At-Talaq (Talak)](https://appngaji.com/at-talaq/): Surat ke-65, 12 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/at-talaq/ayat-1/ sampai ayat-12/
+- [At-Tahrim (Pengharaman)](https://appngaji.com/at-tahrim/): Surat ke-66, 12 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/at-tahrim/ayat-1/ sampai ayat-12/
+- [Al-Mulk (Kerajaan)](https://appngaji.com/al-mulk/): Surat ke-67, 30 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-mulk/ayat-1/ sampai ayat-30/
+- [Al-Qalam (Pena)](https://appngaji.com/al-qalam/): Surat ke-68, 52 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qalam/ayat-1/ sampai ayat-52/
+- [Al-Haqqah (Hari Kiamat)](https://appngaji.com/al-haqqah/): Surat ke-69, 52 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-haqqah/ayat-1/ sampai ayat-52/
+- [Al-Ma'arij (Tempat Naik)](https://appngaji.com/al-maarij/): Surat ke-70, 44 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-maarij/ayat-1/ sampai ayat-44/
+- [Nuh (Nuh)](https://appngaji.com/nuh/): Surat ke-71, 28 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/nuh/ayat-1/ sampai ayat-28/
+- [Al-Jinn (Jin)](https://appngaji.com/al-jinn/): Surat ke-72, 28 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-jinn/ayat-1/ sampai ayat-28/
+- [Al-Muzzammil (Orang Yang Berselimut)](https://appngaji.com/al-muzzammil/): Surat ke-73, 20 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-muzzammil/ayat-1/ sampai ayat-20/
+- [Al-Muddassir (Orang Yang Berkemul)](https://appngaji.com/al-muddassir/): Surat ke-74, 56 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-muddassir/ayat-1/ sampai ayat-56/
+- [Al-Qiyamah (Hari Kiamat)](https://appngaji.com/al-qiyamah/): Surat ke-75, 40 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qiyamah/ayat-1/ sampai ayat-40/
+- [Al-Insan (Manusia)](https://appngaji.com/al-insan/): Surat ke-76, 31 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-insan/ayat-1/ sampai ayat-31/
+- [Al-Mursalat (Malaikat Yang Diutus)](https://appngaji.com/al-mursalat/): Surat ke-77, 50 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-mursalat/ayat-1/ sampai ayat-50/
+- [An-Naba' (Berita Besar)](https://appngaji.com/an-naba/): Surat ke-78, 40 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-naba/ayat-1/ sampai ayat-40/
+- [An-Nazi'at (Malaikat Yang Mencabut)](https://appngaji.com/an-naziat/): Surat ke-79, 46 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-naziat/ayat-1/ sampai ayat-46/
+- ['Abasa (Bermuka Masam)](https://appngaji.com/abasa/): Surat ke-80, 42 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/abasa/ayat-1/ sampai ayat-42/
+- [At-Takwir (Penggulungan)](https://appngaji.com/at-takwir/): Surat ke-81, 29 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/at-takwir/ayat-1/ sampai ayat-29/
+- [Al-Infitar (Terbelah)](https://appngaji.com/al-infitar/): Surat ke-82, 19 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-infitar/ayat-1/ sampai ayat-19/
+- [Al-Mutaffifin (Orang-Orang Curang)](https://appngaji.com/al-mutaffifin/): Surat ke-83, 36 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-mutaffifin/ayat-1/ sampai ayat-36/
+- [Al-Insyiqaq (Terbelah)](https://appngaji.com/al-insyiqaq/): Surat ke-84, 25 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-insyiqaq/ayat-1/ sampai ayat-25/
+- [Al-Buruj (Gugusan Bintang)](https://appngaji.com/al-buruj/): Surat ke-85, 22 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-buruj/ayat-1/ sampai ayat-22/
+- [At-Tariq (Yang Datang Di Malam Hari)](https://appngaji.com/at-tariq/): Surat ke-86, 17 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/at-tariq/ayat-1/ sampai ayat-17/
+- [Al-A'la (Maha Tinggi)](https://appngaji.com/al-ala/): Surat ke-87, 19 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-ala/ayat-1/ sampai ayat-19/
+- [Al-Gasyiyah (Hari Kiamat)](https://appngaji.com/al-gasyiyah/): Surat ke-88, 26 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-gasyiyah/ayat-1/ sampai ayat-26/
+- [Al-Fajr (Fajar)](https://appngaji.com/al-fajr/): Surat ke-89, 30 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-fajr/ayat-1/ sampai ayat-30/
+- [Al-Balad (Negeri)](https://appngaji.com/al-balad/): Surat ke-90, 20 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-balad/ayat-1/ sampai ayat-20/
+- [Asy-Syams (Matahari)](https://appngaji.com/asy-syams/): Surat ke-91, 15 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/asy-syams/ayat-1/ sampai ayat-15/
+- [Al-Lail (Malam)](https://appngaji.com/al-lail/): Surat ke-92, 21 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-lail/ayat-1/ sampai ayat-21/
+- [Ad-Duha (Duha)](https://appngaji.com/ad-duha/): Surat ke-93, 11 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/ad-duha/ayat-1/ sampai ayat-11/
+- [Asy-Syarh (Lapang)](https://appngaji.com/asy-syarh/): Surat ke-94, 8 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/asy-syarh/ayat-1/ sampai ayat-8/
+- [At-Tin (Buah Tin)](https://appngaji.com/at-tin/): Surat ke-95, 8 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/at-tin/ayat-1/ sampai ayat-8/
+- [Al-'Alaq (Segumpal Darah)](https://appngaji.com/al-alaq/): Surat ke-96, 19 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-alaq/ayat-1/ sampai ayat-19/
+- [Al-Qadr (Kemuliaan)](https://appngaji.com/al-qadr/): Surat ke-97, 5 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qadr/ayat-1/ sampai ayat-5/
+- [Al-Bayyinah (Bukti Nyata)](https://appngaji.com/al-bayyinah/): Surat ke-98, 8 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/al-bayyinah/ayat-1/ sampai ayat-8/
+- [Az-Zalzalah (Guncangan)](https://appngaji.com/az-zalzalah/): Surat ke-99, 8 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/az-zalzalah/ayat-1/ sampai ayat-8/
+- [Al-'Adiyat (Kuda Yang Berlari Kencang)](https://appngaji.com/al-adiyat/): Surat ke-100, 11 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-adiyat/ayat-1/ sampai ayat-11/
+- [Al-Qari'ah (Hari Kiamat)](https://appngaji.com/al-qariah/): Surat ke-101, 11 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-qariah/ayat-1/ sampai ayat-11/
+- [At-Takasur (Bermegah-Megahan)](https://appngaji.com/at-takasur/): Surat ke-102, 8 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/at-takasur/ayat-1/ sampai ayat-8/
+- [Al-'Asr (Asar)](https://appngaji.com/al-asr/): Surat ke-103, 3 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-asr/ayat-1/ sampai ayat-3/
+- [Al-Humazah (Pengumpat)](https://appngaji.com/al-humazah/): Surat ke-104, 9 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-humazah/ayat-1/ sampai ayat-9/
+- [Al-Fil (Gajah)](https://appngaji.com/al-fil/): Surat ke-105, 5 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-fil/ayat-1/ sampai ayat-5/
+- [Quraisy (Quraisy)](https://appngaji.com/quraisy/): Surat ke-106, 4 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/quraisy/ayat-1/ sampai ayat-4/
+- [Al-Ma'un (Barang Yang Berguna)](https://appngaji.com/al-maun/): Surat ke-107, 7 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-maun/ayat-1/ sampai ayat-7/
+- [Al-Kausar (Pemberian Yang Banyak)](https://appngaji.com/al-kausar/): Surat ke-108, 3 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-kausar/ayat-1/ sampai ayat-3/
+- [Al-Kafirun (Orang-Orang kafir)](https://appngaji.com/al-kafirun/): Surat ke-109, 6 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-kafirun/ayat-1/ sampai ayat-6/
+- [An-Nasr (Pertolongan)](https://appngaji.com/an-nasr/): Surat ke-110, 3 ayat, Madaniyyah. Ayat per halaman: https://appngaji.com/an-nasr/ayat-1/ sampai ayat-3/
+- [Al-Lahab (Api Yang Bergejolak)](https://appngaji.com/al-lahab/): Surat ke-111, 5 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-lahab/ayat-1/ sampai ayat-5/
+- [Al-Ikhlas (Ikhlas)](https://appngaji.com/al-ikhlas/): Surat ke-112, 4 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-ikhlas/ayat-1/ sampai ayat-4/
+- [Al-Falaq (Subuh)](https://appngaji.com/al-falaq/): Surat ke-113, 5 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/al-falaq/ayat-1/ sampai ayat-5/
+- [An-Nas (Manusia)](https://appngaji.com/an-nas/): Surat ke-114, 6 ayat, Makkiyyah. Ayat per halaman: https://appngaji.com/an-nas/ayat-1/ sampai ayat-6/
+
+## Juz
+
+- [Juz 1](https://appngaji.com/juz-1/): Al-Fatihah ayat 1 sampai Al-Baqarah ayat 141
+- [Juz 2](https://appngaji.com/juz-2/): Al-Baqarah ayat 142 sampai Al-Baqarah ayat 252
+- [Juz 3](https://appngaji.com/juz-3/): Al-Baqarah ayat 253 sampai Ali 'Imran ayat 92
+- [Juz 4](https://appngaji.com/juz-4/): Ali 'Imran ayat 93 sampai An-Nisa' ayat 23
+- [Juz 5](https://appngaji.com/juz-5/): An-Nisa' ayat 24 sampai An-Nisa' ayat 147
+- [Juz 6](https://appngaji.com/juz-6/): An-Nisa' ayat 148 sampai Al-Ma'idah ayat 81
+- [Juz 7](https://appngaji.com/juz-7/): Al-Ma'idah ayat 82 sampai Al-An'am ayat 110
+- [Juz 8](https://appngaji.com/juz-8/): Al-An'am ayat 111 sampai Al-A'raf ayat 87
+- [Juz 9](https://appngaji.com/juz-9/): Al-A'raf ayat 88 sampai Al-Anfal ayat 40
+- [Juz 10](https://appngaji.com/juz-10/): Al-Anfal ayat 41 sampai At-Taubah ayat 92
+- [Juz 11](https://appngaji.com/juz-11/): At-Taubah ayat 93 sampai Hud ayat 5
+- [Juz 12](https://appngaji.com/juz-12/): Hud ayat 6 sampai Yusuf ayat 52
+- [Juz 13](https://appngaji.com/juz-13/): Yusuf ayat 53 sampai Ibrahim ayat 52
+- [Juz 14](https://appngaji.com/juz-14/): Al-Hijr ayat 1 sampai An-Nahl ayat 128
+- [Juz 15](https://appngaji.com/juz-15/): Al-Isra' ayat 1 sampai Al-Kahf ayat 74
+- [Juz 16](https://appngaji.com/juz-16/): Al-Kahf ayat 75 sampai Taha ayat 135
+- [Juz 17](https://appngaji.com/juz-17/): Al-Anbiya' ayat 1 sampai Al-Hajj ayat 78
+- [Juz 18](https://appngaji.com/juz-18/): Al-Mu'minun ayat 1 sampai Al-Furqan ayat 20
+- [Juz 19](https://appngaji.com/juz-19/): Al-Furqan ayat 21 sampai An-Naml ayat 55
+- [Juz 20](https://appngaji.com/juz-20/): An-Naml ayat 56 sampai Al-'Ankabut ayat 45
+- [Juz 21](https://appngaji.com/juz-21/): Al-'Ankabut ayat 46 sampai Al-Ahzab ayat 30
+- [Juz 22](https://appngaji.com/juz-22/): Al-Ahzab ayat 31 sampai Yasin ayat 27
+- [Juz 23](https://appngaji.com/juz-23/): Yasin ayat 28 sampai Az-Zumar ayat 31
+- [Juz 24](https://appngaji.com/juz-24/): Az-Zumar ayat 32 sampai Fussilat ayat 46
+- [Juz 25](https://appngaji.com/juz-25/): Fussilat ayat 47 sampai Al-Jasiyah ayat 37
+- [Juz 26](https://appngaji.com/juz-26/): Al-Ahqaf ayat 1 sampai Az-Zariyat ayat 30
+- [Juz 27](https://appngaji.com/juz-27/): Az-Zariyat ayat 31 sampai Al-Hadid ayat 29
+- [Juz 28](https://appngaji.com/juz-28/): Al-Mujadalah ayat 1 sampai At-Tahrim ayat 12
+- [Juz 29](https://appngaji.com/juz-29/): Al-Mulk ayat 1 sampai Al-Mursalat ayat 50
+- [Juz 30](https://appngaji.com/juz-30/): An-Naba' ayat 1 sampai An-Nas ayat 6
+
+## Optional
+
+- [Sitemap XML](https://appngaji.com/sitemap.xml): semua URL beserta tanggal perubahan terakhir tiap halaman
+- [Program Appngaji.com](https://appngaji.com/program-appngaji/): tentang program AppNgaji

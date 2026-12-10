@@ -40,6 +40,22 @@ Font Arab: LPMQ Isep Misbah dari Lajnah Pentashihan Mushaf Al-Qur'an, Kemenag.
 python3 scripts/build_data.py /path/quran-json /path/quran-api
 ```
 
+## Sitemap, lastmod, dan llms.txt
+
+- `scripts/lastmod.mjs` jalan otomatis sebelum build. Skrip ini menghitung sidik jari isi tiap halaman
+  (data ayat, tafsir, nama surat, template halaman) dan menyimpan tanggalnya di `data/lastmod.json`.
+  Tanggal sebuah URL hanya berubah kalau isi halaman itu berubah, dan `/sitemap.xml` memakainya
+  sebagai `<lastmod>`.
+- Setelah mengubah data atau template, jalankan `npm run lastmod` lalu commit `data/lastmod.json`.
+  Tanpa commit itu, tanggal halaman yang berubah akan ikut waktu build tiap deploy.
+- Skrip yang sama membuat `public/llms.txt` (tersaji di `/llms.txt`).
+
+## Search Console dan Analytics
+
+- Search Console: properti domain `appngaji.com`, diverifikasi lewat record TXT di DNS Vercel.
+- Google Analytics 4: akun "AppNgaji", properti "appngaji.com", Measurement ID `G-ECCF7M17QR`.
+  Tag dipasang di `app/layout.tsx` memakai `GOOGLE_TAG_ID` dari `lib/site.ts`.
+
 ## PWA dan Android
 
 - `app/manifest.ts` dan `public/sw.js` membuat situs bisa di-install dan dibaca offline untuk halaman
