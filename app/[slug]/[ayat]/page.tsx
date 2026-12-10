@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import BackToTop from "@/components/BackToTop";
 import Daftar from "@/components/Daftar";
 import JsonLd from "@/components/JsonLd";
+import MenuAyat from "@/components/MenuAyat";
 import {
   BISMILLAH,
   SURAT,
@@ -67,6 +68,7 @@ export default async function Page({ params }: Props) {
         </header>
         <ol style={{ counterReset: `step-counter ${n - 1}`, paddingBottom: 0 }}>
           <li>
+            <MenuAyat s={surat.no} a={n} />
             <span className="ayat" lang="ar" title={judul}>
               {ar}
             </span>

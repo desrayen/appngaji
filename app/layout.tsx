@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
 import Script from "next/script";
+import AyatAksi from "@/components/AyatAksi";
+import { AuthProvider } from "@/components/Auth";
 import HeaderNav from "@/components/HeaderNav";
 import ServiceWorker from "@/components/ServiceWorker";
 import {
@@ -44,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id" dir="ltr" className={arab.variable}>
       <body id="top">
+        <AuthProvider>
         <header className="header-nav">
           <HeaderNav />
         </header>
@@ -56,6 +59,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
           </span>
         </footer>
+        <AyatAksi />
+        </AuthProvider>
         <ServiceWorker />
         {GOOGLE_TAG_ID ? (
           <>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { useAuth } from "@/components/Auth";
 import { JUMLAH_JUZ, SURAT_RINGKAS } from "@/lib/ringkas";
 
 const surat = SURAT_RINGKAS.map(([slug, nama, arti]) => ({ slug, nama, arti }));
@@ -13,6 +14,8 @@ export default function HeaderNav() {
   const Logo = usePathname() === "/" ? "h1" : "p";
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
+  const { session } = useAuth();
+  const foto = session?.user.user_metadata?.avatar_url as string | undefined;
 
   const hasil = useMemo(() => {
     const k = q.trim().toLowerCase();
@@ -33,6 +36,24 @@ export default function HeaderNav() {
             Baca Al Qur&apos;an Digital hanya di AppNgaji
           </Link>
         </Logo>
+        <Link
+          href="/akun/"
+          prefetch={false}
+          className="akun-link"
+          aria-label={session ? "Akun saya, bookmark, dan terakhir baca" : "Masuk atau daftar"}
+        >
+          {foto ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={foto} alt="" width={26} height={26} referrerPolicy="no-referrer" />
+          ) : (
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"
+              />
+            </svg>
+          )}
+        </Link>
         <input
           type="checkbox"
           id="nav-trigger"

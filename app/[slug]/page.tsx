@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import BackToTop from "@/components/BackToTop";
 import Daftar from "@/components/Daftar";
 import JsonLd from "@/components/JsonLd";
+import MenuAyat from "@/components/MenuAyat";
 import {
   BISMILLAH,
   JUMLAH_JUZ,
@@ -99,6 +100,7 @@ function HalamanSurat({ surat }: { surat: Surat }) {
         <ol>
           {ayat.map(([ar, latin, arti, juz], i) => (
             <li key={i} id={`ayat-${i + 1}`}>
+              <MenuAyat s={surat.no} a={i + 1} />
               <span className="ayat" lang="ar" title={`Surat ${surat.nama} ayat ${i + 1}`}>
                 {ar}
               </span>
@@ -153,6 +155,7 @@ function HalamanJuz({ juz }: { juz: number }) {
                   const n = dari + i;
                   return (
                     <li key={n}>
+                      <MenuAyat s={surat.no} a={n} />
                       <span className="ayat" lang="ar" title={`Surat ${surat.nama} ayat ${n}`}>
                         {ar}
                       </span>

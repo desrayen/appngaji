@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import BackToTop from "@/components/BackToTop";
 import Daftar from "@/components/Daftar";
 import JsonLd from "@/components/JsonLd";
+import LanjutBaca from "@/components/LanjutBaca";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main className="index wrap">
+      <LanjutBaca />
       <Daftar />
       <BackToTop />
       <JsonLd
