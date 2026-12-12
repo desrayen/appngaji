@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.appngaji.app",
+      "sha256_cert_fingerprints": [
+        "85:C4:A8:F5:1A:87:61:10:82:54:2E:96:95:36:EC:BB:3E:BC:52:F9:50:91:E0:FB:6A:48:F4:9E:9C:93:F4:A5"
+      ]
+    }
+  }
+]
