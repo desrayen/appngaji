@@ -17,4 +17,4 @@ export const SUPABASE_KEY =
   process.env.NEXT_PUBLIC_SUPABASE_KEY ?? "sb_publishable_DCA37GcwXoQ9G8zPMFsL-A_wDf3s6in";
 
 // OAuth client ID (Web) Google Cloud untuk Sign in with Google. Bukan rahasia.
-export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID ?? "";
+export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID ?? "413869433848-sish5591gk80sls9s6071b9o0fd2hr2q.apps.googleusercontent.com";
