@@ -13,16 +13,43 @@ arsip situs lama, dengan struktur URL yang sama.
 | Surat dan ayat | `/{slug-surat}/ayat-{n}/` | 6.236 |
 | Juz | `/juz-{n}/` | 30 |
 | Lainnya | `/program-appngaji/` | 1 |
+| Jadwal sholat | `/jadwal-sholat/` dan `/jadwal-sholat/{daerah}/` | 1 + 514 |
+| Jadwal imsakiyah Ramadhan 2027 | `/jadwal-imsakiyah/` dan `/jadwal-imsakiyah/{daerah}/` | 1 + 514 |
+| Jadwal buka puasa Ramadhan 2027 | `/jadwal-buka-puasa/` dan `/jadwal-buka-puasa/{daerah}/` | 1 + 514 |
+
+`{daerah}` adalah nama kabupaten/kota dengan awalan jenisnya, mis. `kota-bogor` dan `kabupaten-bogor`.
 
 Semua halaman dibuat statis saat build. URL selalu diakhiri garis miring (`trailingSlash: true`).
 `/page/` dan `/quranlite/` dari sitemap lama dialihkan ke beranda.
+
+## Halaman jadwal
+
+- **Tanpa API luar.** Daftar 514 kabupaten/kota ada di `data/kota.json` (koordinat ibu kota, ketinggian,
+  zona waktu). Jadwal tiap daerah tersimpan di `data/jadwal/{daerah}.json` (1 Des 2026 s.d. 31 Des 2027,
+  satu hari per baris). Tanggal di luar rentang itu dihitung langsung dengan rumus yang sama di
+  `lib/sholat.ts`, jadi halaman tidak pernah kosong.
+- **Kriteria** mengikuti Kementerian Agama RI: Subuh 20°, Isya 18°, Dhuha 4,5°, imsak 10 menit sebelum
+  Subuh, ihtiyat 2 menit, Terbit/Maghrib dikoreksi ketinggian tempat. Ini bukan jadwal resmi Kemenag;
+  hasilnya bisa selisih 1 sampai 3 menit, terutama Terbit dan Maghrib.
+- **Selalu baru.** Halaman jadwal dibuat ulang paling lama tiap jam (`revalidate = 3600`), sehingga
+  judul (bulan + tahun), ringkasan hari ini, dan `<lastmod>` di sitemap ikut berganti. Jam, hitung
+  mundur, dan tanda "Sekarang" berjalan di browser (`components/jadwal/LiveSholat.tsx`).
+- **Ramadhan 1448 H** diatur di `lib/ramadhan.ts` (1 Ramadhan = 8 Februari 2027, masih perkiraan sampai
+  sidang isbat). Kalau ketetapan pemerintah berbeda, cukup ubah tanggal di file itu.
+- **Tautan internal.** Halaman jadwal hanya ditautkan dari menu utama dan dari sesama halaman jadwal.
+
+```bash
+npm run jadwal                         # buat ulang data/jadwal untuk rentang bawaan
+npm run jadwal 2028-01-01 2028-12-31   # atau rentang lain (menimpa file lama)
+python3 scripts/buat_kota.py ...       # hanya kalau daftar kabupaten/kota berubah
+```
 
 ## Menjalankan
 
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm run build   # membuat 6.391 halaman statis
+npm run build   # membuat 6.391 halaman Al-Qur'an dan 1.545 halaman jadwal
 ```
 
 ## Data

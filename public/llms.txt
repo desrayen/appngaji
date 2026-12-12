@@ -1,6 +1,6 @@
 # AppNgaji
 
-> Al-Qur'an digital berbahasa Indonesia: teks Arab (rasm Kemenag), bacaan latin, terjemahan Indonesia, dan tafsir Kemenag untuk 114 surat, 6.236 ayat, dan 30 juz. Gratis, tanpa iklan, tanpa login.
+> Al-Qur'an digital berbahasa Indonesia: teks Arab (rasm Kemenag), bacaan latin, terjemahan Indonesia, dan tafsir Kemenag untuk 114 surat, 6.236 ayat, dan 30 juz. Ditambah jadwal sholat harian, jadwal imsakiyah, dan jadwal buka puasa Ramadhan 2027 untuk 514 kabupaten/kota di 38 provinsi Indonesia. Gratis, tanpa iklan, tanpa login.
 
 Semua halaman berupa HTML statis berbahasa Indonesia. Pola URL:
 
@@ -9,6 +9,537 @@ Semua halaman berupa HTML statis berbahasa Indonesia. Pola URL:
 - Juz: `https://appngaji.com/juz-{nomor}/` berisi seluruh ayat dalam juz itu.
 
 Sumber teks: terjemahan dan tafsir Kementerian Agama RI (quran.kemenag.go.id). Saat mengutip, sebutkan nama surat dan nomor ayat, dan tautkan ke halaman ayatnya.
+
+Halaman jadwal memakai pola URL berikut. `{daerah}` adalah nama kabupaten/kota dengan awalan `kota-` atau `kabupaten-`, misalnya `kota-bogor` dan `kabupaten-bogor`:
+
+- Jadwal sholat: `https://appngaji.com/jadwal-sholat/{daerah}/` berisi jadwal hari ini (Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya), jadwal sebulan penuh bulan berjalan dan bulan berikutnya, tanggal Hijriah, arah kiblat, koordinat, dan pertanyaan umum. Diperbarui setiap hari.
+- Jadwal imsakiyah Ramadhan 2027 (1448 H): `https://appngaji.com/jadwal-imsakiyah/{daerah}/` berisi tabel 30 hari, 8 Februari sampai 9 Maret 2027.
+- Jadwal buka puasa Ramadhan 2027 (1448 H): `https://appngaji.com/jadwal-buka-puasa/{daerah}/` berisi waktu Maghrib, Isya, dan lama puasa 30 hari.
+
+Waktu sholat dihitung AppNgaji dari posisi matahari di ibu kota tiap kabupaten/kota dengan kriteria Kementerian Agama RI (Subuh 20°, Isya 18°, imsak 10 menit sebelum Subuh, ihtiyat 2 menit) dan ditulis dalam zona waktu daerahnya (WIB, WITA, atau WIT). Ini bukan jadwal resmi Kemenag dan bisa selisih 1 sampai 3 menit. Awal Ramadhan 1448 H (8 Februari 2027) masih perkiraan sampai sidang isbat. Saat mengutip, sebutkan nama daerah, tanggal, dan zona waktunya.
+
+## Jadwal
+
+- [Jadwal Sholat Hari Ini](https://appngaji.com/jadwal-sholat/): daftar 514 kabupaten/kota per provinsi, jadwal kota besar, dan cara perhitungannya
+- [Jadwal Imsakiyah Ramadhan 2027](https://appngaji.com/jadwal-imsakiyah/): imsakiyah per daerah, tanggal penting Ramadhan 1448 H, niat puasa
+- [Jadwal Buka Puasa Ramadhan 2027](https://appngaji.com/jadwal-buka-puasa/): waktu berbuka per daerah, doa buka puasa
+
+## Jadwal Sholat per Kabupaten/Kota
+
+- [Jadwal Sholat Kabupaten Aceh Barat](https://appngaji.com/jadwal-sholat/kabupaten-aceh-barat/): Aceh, WIB, dihitung di Meulaboh
+- [Jadwal Sholat Kabupaten Aceh Barat Daya](https://appngaji.com/jadwal-sholat/kabupaten-aceh-barat-daya/): Aceh, WIB, dihitung di Blangpidie
+- [Jadwal Sholat Kabupaten Aceh Besar](https://appngaji.com/jadwal-sholat/kabupaten-aceh-besar/): Aceh, WIB, dihitung di Kota Jantho
+- [Jadwal Sholat Kabupaten Aceh Jaya](https://appngaji.com/jadwal-sholat/kabupaten-aceh-jaya/): Aceh, WIB, dihitung di Calang
+- [Jadwal Sholat Kabupaten Aceh Selatan](https://appngaji.com/jadwal-sholat/kabupaten-aceh-selatan/): Aceh, WIB, dihitung di Tapak Tuan
+- [Jadwal Sholat Kabupaten Aceh Singkil](https://appngaji.com/jadwal-sholat/kabupaten-aceh-singkil/): Aceh, WIB, dihitung di Singkil
+- [Jadwal Sholat Kabupaten Aceh Tamiang](https://appngaji.com/jadwal-sholat/kabupaten-aceh-tamiang/): Aceh, WIB, dihitung di Karang Baru
+- [Jadwal Sholat Kabupaten Aceh Tengah](https://appngaji.com/jadwal-sholat/kabupaten-aceh-tengah/): Aceh, WIB, dihitung di Takengon
+- [Jadwal Sholat Kabupaten Aceh Tenggara](https://appngaji.com/jadwal-sholat/kabupaten-aceh-tenggara/): Aceh, WIB, dihitung di Kutacane
+- [Jadwal Sholat Kabupaten Aceh Timur](https://appngaji.com/jadwal-sholat/kabupaten-aceh-timur/): Aceh, WIB, dihitung di Idi Rayeuk
+- [Jadwal Sholat Kabupaten Aceh Utara](https://appngaji.com/jadwal-sholat/kabupaten-aceh-utara/): Aceh, WIB, dihitung di Lhoksukon
+- [Jadwal Sholat Kabupaten Bener Meriah](https://appngaji.com/jadwal-sholat/kabupaten-bener-meriah/): Aceh, WIB, dihitung di Simpang Tiga Redelong
+- [Jadwal Sholat Kabupaten Bireuen](https://appngaji.com/jadwal-sholat/kabupaten-bireuen/): Aceh, WIB, dihitung di Bireuen
+- [Jadwal Sholat Kabupaten Gayo Lues](https://appngaji.com/jadwal-sholat/kabupaten-gayo-lues/): Aceh, WIB, dihitung di Blang Kejeren
+- [Jadwal Sholat Kabupaten Nagan Raya](https://appngaji.com/jadwal-sholat/kabupaten-nagan-raya/): Aceh, WIB, dihitung di Suka Makmue
+- [Jadwal Sholat Kabupaten Pidie](https://appngaji.com/jadwal-sholat/kabupaten-pidie/): Aceh, WIB, dihitung di Sigli
+- [Jadwal Sholat Kabupaten Pidie Jaya](https://appngaji.com/jadwal-sholat/kabupaten-pidie-jaya/): Aceh, WIB, dihitung di Meureudu
+- [Jadwal Sholat Kabupaten Simeulue](https://appngaji.com/jadwal-sholat/kabupaten-simeulue/): Aceh, WIB, dihitung di Sinabang
+- [Jadwal Sholat Kota Banda Aceh](https://appngaji.com/jadwal-sholat/kota-banda-aceh/): Aceh, WIB, dihitung di Banda Aceh
+- [Jadwal Sholat Kota Langsa](https://appngaji.com/jadwal-sholat/kota-langsa/): Aceh, WIB, dihitung di Langsa
+- [Jadwal Sholat Kota Lhokseumawe](https://appngaji.com/jadwal-sholat/kota-lhokseumawe/): Aceh, WIB, dihitung di Lhokseumawe
+- [Jadwal Sholat Kota Sabang](https://appngaji.com/jadwal-sholat/kota-sabang/): Aceh, WIB, dihitung di Sabang
+- [Jadwal Sholat Kota Subulussalam](https://appngaji.com/jadwal-sholat/kota-subulussalam/): Aceh, WIB, dihitung di Subulussalam
+- [Jadwal Sholat Kabupaten Asahan](https://appngaji.com/jadwal-sholat/kabupaten-asahan/): Sumatera Utara, WIB, dihitung di Kisaran
+- [Jadwal Sholat Kabupaten Batu Bara](https://appngaji.com/jadwal-sholat/kabupaten-batu-bara/): Sumatera Utara, WIB, dihitung di Limapuluh
+- [Jadwal Sholat Kabupaten Dairi](https://appngaji.com/jadwal-sholat/kabupaten-dairi/): Sumatera Utara, WIB, dihitung di Sidikalang
+- [Jadwal Sholat Kabupaten Deli Serdang](https://appngaji.com/jadwal-sholat/kabupaten-deli-serdang/): Sumatera Utara, WIB, dihitung di Lubuk Pakam
+- [Jadwal Sholat Kabupaten Humbang Hasundutan](https://appngaji.com/jadwal-sholat/kabupaten-humbang-hasundutan/): Sumatera Utara, WIB, dihitung di Dolok Sanggul
+- [Jadwal Sholat Kabupaten Karo](https://appngaji.com/jadwal-sholat/kabupaten-karo/): Sumatera Utara, WIB, dihitung di Kabanjahe
+- [Jadwal Sholat Kabupaten Labuhanbatu](https://appngaji.com/jadwal-sholat/kabupaten-labuhanbatu/): Sumatera Utara, WIB, dihitung di Rantau Prapat
+- [Jadwal Sholat Kabupaten Labuhanbatu Selatan](https://appngaji.com/jadwal-sholat/kabupaten-labuhanbatu-selatan/): Sumatera Utara, WIB, dihitung di Pinang
+- [Jadwal Sholat Kabupaten Labuhanbatu Utara](https://appngaji.com/jadwal-sholat/kabupaten-labuhanbatu-utara/): Sumatera Utara, WIB, dihitung di Aek Kanopan
+- [Jadwal Sholat Kabupaten Langkat](https://appngaji.com/jadwal-sholat/kabupaten-langkat/): Sumatera Utara, WIB, dihitung di Stabat
+- [Jadwal Sholat Kabupaten Mandailing Natal](https://appngaji.com/jadwal-sholat/kabupaten-mandailing-natal/): Sumatera Utara, WIB, dihitung di Panyabungan
+- [Jadwal Sholat Kabupaten Nias](https://appngaji.com/jadwal-sholat/kabupaten-nias/): Sumatera Utara, WIB, dihitung di Gido
+- [Jadwal Sholat Kabupaten Nias Barat](https://appngaji.com/jadwal-sholat/kabupaten-nias-barat/): Sumatera Utara, WIB, dihitung di Lahomi
+- [Jadwal Sholat Kabupaten Nias Selatan](https://appngaji.com/jadwal-sholat/kabupaten-nias-selatan/): Sumatera Utara, WIB, dihitung di Teluk Dalam
+- [Jadwal Sholat Kabupaten Nias Utara](https://appngaji.com/jadwal-sholat/kabupaten-nias-utara/): Sumatera Utara, WIB, dihitung di Lotu
+- [Jadwal Sholat Kabupaten Padang Lawas](https://appngaji.com/jadwal-sholat/kabupaten-padang-lawas/): Sumatera Utara, WIB, dihitung di Sibuhuan
+- [Jadwal Sholat Kabupaten Padang Lawas Utara](https://appngaji.com/jadwal-sholat/kabupaten-padang-lawas-utara/): Sumatera Utara, WIB, dihitung di Gunung Tua
+- [Jadwal Sholat Kabupaten Pakpak Bharat](https://appngaji.com/jadwal-sholat/kabupaten-pakpak-bharat/): Sumatera Utara, WIB, dihitung di Salak
+- [Jadwal Sholat Kabupaten Samosir](https://appngaji.com/jadwal-sholat/kabupaten-samosir/): Sumatera Utara, WIB, dihitung di Pangururan
+- [Jadwal Sholat Kabupaten Serdang Bedagai](https://appngaji.com/jadwal-sholat/kabupaten-serdang-bedagai/): Sumatera Utara, WIB, dihitung di Sei Rampah
+- [Jadwal Sholat Kabupaten Simalungun](https://appngaji.com/jadwal-sholat/kabupaten-simalungun/): Sumatera Utara, WIB, dihitung di Raya
+- [Jadwal Sholat Kabupaten Tapanuli Selatan](https://appngaji.com/jadwal-sholat/kabupaten-tapanuli-selatan/): Sumatera Utara, WIB, dihitung di Sipirok
+- [Jadwal Sholat Kabupaten Tapanuli Tengah](https://appngaji.com/jadwal-sholat/kabupaten-tapanuli-tengah/): Sumatera Utara, WIB, dihitung di Pandan
+- [Jadwal Sholat Kabupaten Tapanuli Utara](https://appngaji.com/jadwal-sholat/kabupaten-tapanuli-utara/): Sumatera Utara, WIB, dihitung di Tarutung
+- [Jadwal Sholat Kabupaten Toba](https://appngaji.com/jadwal-sholat/kabupaten-toba/): Sumatera Utara, WIB, dihitung di Balige
+- [Jadwal Sholat Kota Binjai](https://appngaji.com/jadwal-sholat/kota-binjai/): Sumatera Utara, WIB, dihitung di Binjai
+- [Jadwal Sholat Kota Gunungsitoli](https://appngaji.com/jadwal-sholat/kota-gunungsitoli/): Sumatera Utara, WIB, dihitung di Gunungsitoli
+- [Jadwal Sholat Kota Medan](https://appngaji.com/jadwal-sholat/kota-medan/): Sumatera Utara, WIB, dihitung di Medan
+- [Jadwal Sholat Kota Padangsidimpuan](https://appngaji.com/jadwal-sholat/kota-padangsidimpuan/): Sumatera Utara, WIB, dihitung di Padangsidimpuan
+- [Jadwal Sholat Kota Pematangsiantar](https://appngaji.com/jadwal-sholat/kota-pematangsiantar/): Sumatera Utara, WIB, dihitung di Pematangsiantar
+- [Jadwal Sholat Kota Sibolga](https://appngaji.com/jadwal-sholat/kota-sibolga/): Sumatera Utara, WIB, dihitung di Sibolga
+- [Jadwal Sholat Kota Tanjungbalai](https://appngaji.com/jadwal-sholat/kota-tanjungbalai/): Sumatera Utara, WIB, dihitung di Tanjungbalai
+- [Jadwal Sholat Kota Tebing Tinggi](https://appngaji.com/jadwal-sholat/kota-tebing-tinggi/): Sumatera Utara, WIB, dihitung di Tebing Tinggi
+- [Jadwal Sholat Kabupaten Agam](https://appngaji.com/jadwal-sholat/kabupaten-agam/): Sumatera Barat, WIB, dihitung di Lubuk Basung
+- [Jadwal Sholat Kabupaten Dharmasraya](https://appngaji.com/jadwal-sholat/kabupaten-dharmasraya/): Sumatera Barat, WIB, dihitung di Pulau Punjung
+- [Jadwal Sholat Kabupaten Kepulauan Mentawai](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-mentawai/): Sumatera Barat, WIB, dihitung di Tuapejat
+- [Jadwal Sholat Kabupaten Lima Puluh Kota](https://appngaji.com/jadwal-sholat/kabupaten-lima-puluh-kota/): Sumatera Barat, WIB, dihitung di Sarilamak
+- [Jadwal Sholat Kabupaten Padang Pariaman](https://appngaji.com/jadwal-sholat/kabupaten-padang-pariaman/): Sumatera Barat, WIB, dihitung di Parit Malintang
+- [Jadwal Sholat Kabupaten Pasaman](https://appngaji.com/jadwal-sholat/kabupaten-pasaman/): Sumatera Barat, WIB, dihitung di Lubuk Sikaping
+- [Jadwal Sholat Kabupaten Pasaman Barat](https://appngaji.com/jadwal-sholat/kabupaten-pasaman-barat/): Sumatera Barat, WIB, dihitung di Simpang Ampek
+- [Jadwal Sholat Kabupaten Pesisir Selatan](https://appngaji.com/jadwal-sholat/kabupaten-pesisir-selatan/): Sumatera Barat, WIB, dihitung di Painan
+- [Jadwal Sholat Kabupaten Sijunjung](https://appngaji.com/jadwal-sholat/kabupaten-sijunjung/): Sumatera Barat, WIB, dihitung di Muaro Sijunjung
+- [Jadwal Sholat Kabupaten Solok](https://appngaji.com/jadwal-sholat/kabupaten-solok/): Sumatera Barat, WIB, dihitung di Arosuka
+- [Jadwal Sholat Kabupaten Solok Selatan](https://appngaji.com/jadwal-sholat/kabupaten-solok-selatan/): Sumatera Barat, WIB, dihitung di Padang Aro
+- [Jadwal Sholat Kabupaten Tanah Datar](https://appngaji.com/jadwal-sholat/kabupaten-tanah-datar/): Sumatera Barat, WIB, dihitung di Batusangkar
+- [Jadwal Sholat Kota Bukittinggi](https://appngaji.com/jadwal-sholat/kota-bukittinggi/): Sumatera Barat, WIB, dihitung di Bukittinggi
+- [Jadwal Sholat Kota Padang](https://appngaji.com/jadwal-sholat/kota-padang/): Sumatera Barat, WIB, dihitung di Padang
+- [Jadwal Sholat Kota Padang Panjang](https://appngaji.com/jadwal-sholat/kota-padang-panjang/): Sumatera Barat, WIB, dihitung di Padangpanjang
+- [Jadwal Sholat Kota Pariaman](https://appngaji.com/jadwal-sholat/kota-pariaman/): Sumatera Barat, WIB, dihitung di Pariaman
+- [Jadwal Sholat Kota Payakumbuh](https://appngaji.com/jadwal-sholat/kota-payakumbuh/): Sumatera Barat, WIB, dihitung di Payakumbuh
+- [Jadwal Sholat Kota Sawahlunto](https://appngaji.com/jadwal-sholat/kota-sawahlunto/): Sumatera Barat, WIB, dihitung di Sawahlunto
+- [Jadwal Sholat Kota Solok](https://appngaji.com/jadwal-sholat/kota-solok/): Sumatera Barat, WIB, dihitung di Solok
+- [Jadwal Sholat Kabupaten Bengkalis](https://appngaji.com/jadwal-sholat/kabupaten-bengkalis/): Riau, WIB, dihitung di Bengkalis
+- [Jadwal Sholat Kabupaten Indragiri Hilir](https://appngaji.com/jadwal-sholat/kabupaten-indragiri-hilir/): Riau, WIB, dihitung di Tembilahan
+- [Jadwal Sholat Kabupaten Indragiri Hulu](https://appngaji.com/jadwal-sholat/kabupaten-indragiri-hulu/): Riau, WIB, dihitung di Rengat
+- [Jadwal Sholat Kabupaten Kampar](https://appngaji.com/jadwal-sholat/kabupaten-kampar/): Riau, WIB, dihitung di Bangkinang
+- [Jadwal Sholat Kabupaten Kepulauan Meranti](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-meranti/): Riau, WIB, dihitung di Selatpanjang
+- [Jadwal Sholat Kabupaten Kuantan Singingi](https://appngaji.com/jadwal-sholat/kabupaten-kuantan-singingi/): Riau, WIB, dihitung di Taluk Kuantan
+- [Jadwal Sholat Kabupaten Pelalawan](https://appngaji.com/jadwal-sholat/kabupaten-pelalawan/): Riau, WIB, dihitung di Pangkalan Kerinci
+- [Jadwal Sholat Kabupaten Rokan Hilir](https://appngaji.com/jadwal-sholat/kabupaten-rokan-hilir/): Riau, WIB, dihitung di Bagansiapiapi
+- [Jadwal Sholat Kabupaten Rokan Hulu](https://appngaji.com/jadwal-sholat/kabupaten-rokan-hulu/): Riau, WIB, dihitung di Pasir Pengaraian
+- [Jadwal Sholat Kabupaten Siak](https://appngaji.com/jadwal-sholat/kabupaten-siak/): Riau, WIB, dihitung di Siak Sri Indrapura
+- [Jadwal Sholat Kota Dumai](https://appngaji.com/jadwal-sholat/kota-dumai/): Riau, WIB, dihitung di Dumai
+- [Jadwal Sholat Kota Pekanbaru](https://appngaji.com/jadwal-sholat/kota-pekanbaru/): Riau, WIB, dihitung di Pekanbaru
+- [Jadwal Sholat Kabupaten Batanghari](https://appngaji.com/jadwal-sholat/kabupaten-batanghari/): Jambi, WIB, dihitung di Muara Bulian
+- [Jadwal Sholat Kabupaten Bungo](https://appngaji.com/jadwal-sholat/kabupaten-bungo/): Jambi, WIB, dihitung di Muara Bungo
+- [Jadwal Sholat Kabupaten Kerinci](https://appngaji.com/jadwal-sholat/kabupaten-kerinci/): Jambi, WIB, dihitung di Siulak
+- [Jadwal Sholat Kabupaten Merangin](https://appngaji.com/jadwal-sholat/kabupaten-merangin/): Jambi, WIB, dihitung di Bangko
+- [Jadwal Sholat Kabupaten Muaro Jambi](https://appngaji.com/jadwal-sholat/kabupaten-muaro-jambi/): Jambi, WIB, dihitung di Sengeti
+- [Jadwal Sholat Kabupaten Sarolangun](https://appngaji.com/jadwal-sholat/kabupaten-sarolangun/): Jambi, WIB, dihitung di Sarolangun
+- [Jadwal Sholat Kabupaten Tanjung Jabung Barat](https://appngaji.com/jadwal-sholat/kabupaten-tanjung-jabung-barat/): Jambi, WIB, dihitung di Kuala Tungkal
+- [Jadwal Sholat Kabupaten Tanjung Jabung Timur](https://appngaji.com/jadwal-sholat/kabupaten-tanjung-jabung-timur/): Jambi, WIB, dihitung di Muara Sabak
+- [Jadwal Sholat Kabupaten Tebo](https://appngaji.com/jadwal-sholat/kabupaten-tebo/): Jambi, WIB, dihitung di Muara Tebo
+- [Jadwal Sholat Kota Jambi](https://appngaji.com/jadwal-sholat/kota-jambi/): Jambi, WIB, dihitung di Jambi
+- [Jadwal Sholat Kota Sungai Penuh](https://appngaji.com/jadwal-sholat/kota-sungai-penuh/): Jambi, WIB, dihitung di Sungaipenuh
+- [Jadwal Sholat Kabupaten Banyuasin](https://appngaji.com/jadwal-sholat/kabupaten-banyuasin/): Sumatera Selatan, WIB, dihitung di Pangkalan Balai
+- [Jadwal Sholat Kabupaten Empat Lawang](https://appngaji.com/jadwal-sholat/kabupaten-empat-lawang/): Sumatera Selatan, WIB, dihitung di Tebing Tinggi
+- [Jadwal Sholat Kabupaten Lahat](https://appngaji.com/jadwal-sholat/kabupaten-lahat/): Sumatera Selatan, WIB, dihitung di Lahat
+- [Jadwal Sholat Kabupaten Muara Enim](https://appngaji.com/jadwal-sholat/kabupaten-muara-enim/): Sumatera Selatan, WIB, dihitung di Muara Enim
+- [Jadwal Sholat Kabupaten Musi Banyuasin](https://appngaji.com/jadwal-sholat/kabupaten-musi-banyuasin/): Sumatera Selatan, WIB, dihitung di Sekayu
+- [Jadwal Sholat Kabupaten Musi Rawas](https://appngaji.com/jadwal-sholat/kabupaten-musi-rawas/): Sumatera Selatan, WIB, dihitung di Muara Beliti Baru
+- [Jadwal Sholat Kabupaten Musi Rawas Utara](https://appngaji.com/jadwal-sholat/kabupaten-musi-rawas-utara/): Sumatera Selatan, WIB, dihitung di Rupit
+- [Jadwal Sholat Kabupaten Ogan Ilir](https://appngaji.com/jadwal-sholat/kabupaten-ogan-ilir/): Sumatera Selatan, WIB, dihitung di Indralaya
+- [Jadwal Sholat Kabupaten Ogan Komering](https://appngaji.com/jadwal-sholat/kabupaten-ogan-komering/): Sumatera Selatan, WIB, dihitung di Kayu Agung
+- [Jadwal Sholat Kabupaten Ogan Komering Ulu](https://appngaji.com/jadwal-sholat/kabupaten-ogan-komering-ulu/): Sumatera Selatan, WIB, dihitung di Baturaja
+- [Jadwal Sholat Kabupaten Ogan Komering Ulu Selatan](https://appngaji.com/jadwal-sholat/kabupaten-ogan-komering-ulu-selatan/): Sumatera Selatan, WIB, dihitung di Muaradua
+- [Jadwal Sholat Kabupaten Ogan Komering Ulu Timur](https://appngaji.com/jadwal-sholat/kabupaten-ogan-komering-ulu-timur/): Sumatera Selatan, WIB, dihitung di Martapura
+- [Jadwal Sholat Kabupaten Penukal Abab Lematang Ilir](https://appngaji.com/jadwal-sholat/kabupaten-penukal-abab-lematang-ilir/): Sumatera Selatan, WIB, dihitung di Talang Ubi
+- [Jadwal Sholat Kota Lubuk Linggau](https://appngaji.com/jadwal-sholat/kota-lubuk-linggau/): Sumatera Selatan, WIB, dihitung di Lubuklinggau
+- [Jadwal Sholat Kota Pagar Alam](https://appngaji.com/jadwal-sholat/kota-pagar-alam/): Sumatera Selatan, WIB, dihitung di Pagar Alam
+- [Jadwal Sholat Kota Palembang](https://appngaji.com/jadwal-sholat/kota-palembang/): Sumatera Selatan, WIB, dihitung di Palembang
+- [Jadwal Sholat Kota Prabumulih](https://appngaji.com/jadwal-sholat/kota-prabumulih/): Sumatera Selatan, WIB, dihitung di Kota Prabumulih
+- [Jadwal Sholat Kabupaten Bengkulu Selatan](https://appngaji.com/jadwal-sholat/kabupaten-bengkulu-selatan/): Bengkulu, WIB, dihitung di Manna
+- [Jadwal Sholat Kabupaten Bengkulu Tengah](https://appngaji.com/jadwal-sholat/kabupaten-bengkulu-tengah/): Bengkulu, WIB, dihitung di Karang Tinggi
+- [Jadwal Sholat Kabupaten Bengkulu Utara](https://appngaji.com/jadwal-sholat/kabupaten-bengkulu-utara/): Bengkulu, WIB, dihitung di Arga Makmur
+- [Jadwal Sholat Kabupaten Kaur](https://appngaji.com/jadwal-sholat/kabupaten-kaur/): Bengkulu, WIB, dihitung di Bintuhan
+- [Jadwal Sholat Kabupaten Kepahiang](https://appngaji.com/jadwal-sholat/kabupaten-kepahiang/): Bengkulu, WIB, dihitung di Kepahiang
+- [Jadwal Sholat Kabupaten Lebong](https://appngaji.com/jadwal-sholat/kabupaten-lebong/): Bengkulu, WIB, dihitung di Muara Aman
+- [Jadwal Sholat Kabupaten Mukomuko](https://appngaji.com/jadwal-sholat/kabupaten-mukomuko/): Bengkulu, WIB, dihitung di Mukomuko
+- [Jadwal Sholat Kabupaten Rejang Lebong](https://appngaji.com/jadwal-sholat/kabupaten-rejang-lebong/): Bengkulu, WIB, dihitung di Curup
+- [Jadwal Sholat Kabupaten Seluma](https://appngaji.com/jadwal-sholat/kabupaten-seluma/): Bengkulu, WIB, dihitung di Tais
+- [Jadwal Sholat Kota Bengkulu](https://appngaji.com/jadwal-sholat/kota-bengkulu/): Bengkulu, WIB, dihitung di Bengkulu
+- [Jadwal Sholat Kabupaten Lampung Barat](https://appngaji.com/jadwal-sholat/kabupaten-lampung-barat/): Lampung, WIB, dihitung di Liwa
+- [Jadwal Sholat Kabupaten Lampung Selatan](https://appngaji.com/jadwal-sholat/kabupaten-lampung-selatan/): Lampung, WIB, dihitung di Kalianda
+- [Jadwal Sholat Kabupaten Lampung Tengah](https://appngaji.com/jadwal-sholat/kabupaten-lampung-tengah/): Lampung, WIB, dihitung di Gunung Sugih
+- [Jadwal Sholat Kabupaten Lampung Timur](https://appngaji.com/jadwal-sholat/kabupaten-lampung-timur/): Lampung, WIB, dihitung di Sukadana
+- [Jadwal Sholat Kabupaten Lampung Utara](https://appngaji.com/jadwal-sholat/kabupaten-lampung-utara/): Lampung, WIB, dihitung di Kotabumi
+- [Jadwal Sholat Kabupaten Mesuji](https://appngaji.com/jadwal-sholat/kabupaten-mesuji/): Lampung, WIB, dihitung di Mesuji
+- [Jadwal Sholat Kabupaten Pesawaran](https://appngaji.com/jadwal-sholat/kabupaten-pesawaran/): Lampung, WIB, dihitung di Gedong Tataan
+- [Jadwal Sholat Kabupaten Pesisir Barat](https://appngaji.com/jadwal-sholat/kabupaten-pesisir-barat/): Lampung, WIB, dihitung di Krui
+- [Jadwal Sholat Kabupaten Pringsewu](https://appngaji.com/jadwal-sholat/kabupaten-pringsewu/): Lampung, WIB, dihitung di Pringsewu
+- [Jadwal Sholat Kabupaten Tanggamus](https://appngaji.com/jadwal-sholat/kabupaten-tanggamus/): Lampung, WIB, dihitung di Kota Agung
+- [Jadwal Sholat Kabupaten Tulang Bawang](https://appngaji.com/jadwal-sholat/kabupaten-tulang-bawang/): Lampung, WIB, dihitung di Menggala
+- [Jadwal Sholat Kabupaten Tulang Bawang Barat](https://appngaji.com/jadwal-sholat/kabupaten-tulang-bawang-barat/): Lampung, WIB, dihitung di Tulang Bawang Tengah
+- [Jadwal Sholat Kabupaten Way Kanan](https://appngaji.com/jadwal-sholat/kabupaten-way-kanan/): Lampung, WIB, dihitung di Blambangan Umpu
+- [Jadwal Sholat Kota Bandar Lampung](https://appngaji.com/jadwal-sholat/kota-bandar-lampung/): Lampung, WIB, dihitung di Bandar Lampung
+- [Jadwal Sholat Kota Metro](https://appngaji.com/jadwal-sholat/kota-metro/): Lampung, WIB, dihitung di Metro
+- [Jadwal Sholat Kabupaten Bangka](https://appngaji.com/jadwal-sholat/kabupaten-bangka/): Kepulauan Bangka Belitung, WIB, dihitung di Sungai Liat
+- [Jadwal Sholat Kabupaten Bangka Barat](https://appngaji.com/jadwal-sholat/kabupaten-bangka-barat/): Kepulauan Bangka Belitung, WIB, dihitung di Muntok
+- [Jadwal Sholat Kabupaten Bangka Selatan](https://appngaji.com/jadwal-sholat/kabupaten-bangka-selatan/): Kepulauan Bangka Belitung, WIB, dihitung di Toboali
+- [Jadwal Sholat Kabupaten Bangka Tengah](https://appngaji.com/jadwal-sholat/kabupaten-bangka-tengah/): Kepulauan Bangka Belitung, WIB, dihitung di Koba
+- [Jadwal Sholat Kabupaten Belitung](https://appngaji.com/jadwal-sholat/kabupaten-belitung/): Kepulauan Bangka Belitung, WIB, dihitung di Tanjung Pandan
+- [Jadwal Sholat Kabupaten Belitung Timur](https://appngaji.com/jadwal-sholat/kabupaten-belitung-timur/): Kepulauan Bangka Belitung, WIB, dihitung di Manggar
+- [Jadwal Sholat Kota Pangkal Pinang](https://appngaji.com/jadwal-sholat/kota-pangkal-pinang/): Kepulauan Bangka Belitung, WIB, dihitung di Pangkalpinang
+- [Jadwal Sholat Kabupaten Bintan](https://appngaji.com/jadwal-sholat/kabupaten-bintan/): Kepulauan Riau, WIB, dihitung di Bandar Seri Bentan
+- [Jadwal Sholat Kabupaten Karimun](https://appngaji.com/jadwal-sholat/kabupaten-karimun/): Kepulauan Riau, WIB, dihitung di Tanjung Balai Karimun
+- [Jadwal Sholat Kabupaten Kepulauan Anambas](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-anambas/): Kepulauan Riau, WIB, dihitung di Tarempa
+- [Jadwal Sholat Kabupaten Lingga](https://appngaji.com/jadwal-sholat/kabupaten-lingga/): Kepulauan Riau, WIB, dihitung di Daik
+- [Jadwal Sholat Kabupaten Natuna](https://appngaji.com/jadwal-sholat/kabupaten-natuna/): Kepulauan Riau, WIB, dihitung di Ranai
+- [Jadwal Sholat Kota Batam](https://appngaji.com/jadwal-sholat/kota-batam/): Kepulauan Riau, WIB, dihitung di Batam
+- [Jadwal Sholat Kota Tanjung Pinang](https://appngaji.com/jadwal-sholat/kota-tanjung-pinang/): Kepulauan Riau, WIB, dihitung di Tanjungpinang
+- [Jadwal Sholat Kabupaten Kepulauan Seribu](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-seribu/): DKI Jakarta, WIB, dihitung di Pulau Pramuka
+- [Jadwal Sholat Kota Jakarta Barat](https://appngaji.com/jadwal-sholat/kota-jakarta-barat/): DKI Jakarta, WIB, dihitung di Kembangan
+- [Jadwal Sholat Kota Jakarta Pusat](https://appngaji.com/jadwal-sholat/kota-jakarta-pusat/): DKI Jakarta, WIB, dihitung di Menteng
+- [Jadwal Sholat Kota Jakarta Selatan](https://appngaji.com/jadwal-sholat/kota-jakarta-selatan/): DKI Jakarta, WIB, dihitung di Kebayoran Baru
+- [Jadwal Sholat Kota Jakarta Timur](https://appngaji.com/jadwal-sholat/kota-jakarta-timur/): DKI Jakarta, WIB, dihitung di Cakung
+- [Jadwal Sholat Kota Jakarta Utara](https://appngaji.com/jadwal-sholat/kota-jakarta-utara/): DKI Jakarta, WIB, dihitung di Koja
+- [Jadwal Sholat Kabupaten Bandung](https://appngaji.com/jadwal-sholat/kabupaten-bandung/): Jawa Barat, WIB, dihitung di Soreang
+- [Jadwal Sholat Kabupaten Bandung Barat](https://appngaji.com/jadwal-sholat/kabupaten-bandung-barat/): Jawa Barat, WIB, dihitung di Ngamprah
+- [Jadwal Sholat Kabupaten Bekasi](https://appngaji.com/jadwal-sholat/kabupaten-bekasi/): Jawa Barat, WIB, dihitung di Cikarang Pusat
+- [Jadwal Sholat Kabupaten Bogor](https://appngaji.com/jadwal-sholat/kabupaten-bogor/): Jawa Barat, WIB, dihitung di Cibinong
+- [Jadwal Sholat Kabupaten Ciamis](https://appngaji.com/jadwal-sholat/kabupaten-ciamis/): Jawa Barat, WIB, dihitung di Ciamis
+- [Jadwal Sholat Kabupaten Cianjur](https://appngaji.com/jadwal-sholat/kabupaten-cianjur/): Jawa Barat, WIB, dihitung di Cianjur
+- [Jadwal Sholat Kabupaten Cirebon](https://appngaji.com/jadwal-sholat/kabupaten-cirebon/): Jawa Barat, WIB, dihitung di Sumber
+- [Jadwal Sholat Kabupaten Garut](https://appngaji.com/jadwal-sholat/kabupaten-garut/): Jawa Barat, WIB, dihitung di Tarogong Kidul
+- [Jadwal Sholat Kabupaten Indramayu](https://appngaji.com/jadwal-sholat/kabupaten-indramayu/): Jawa Barat, WIB, dihitung di Indramayu
+- [Jadwal Sholat Kabupaten Karawang](https://appngaji.com/jadwal-sholat/kabupaten-karawang/): Jawa Barat, WIB, dihitung di Karawang Barat
+- [Jadwal Sholat Kabupaten Kuningan](https://appngaji.com/jadwal-sholat/kabupaten-kuningan/): Jawa Barat, WIB, dihitung di Kuningan
+- [Jadwal Sholat Kabupaten Majalengka](https://appngaji.com/jadwal-sholat/kabupaten-majalengka/): Jawa Barat, WIB, dihitung di Majalengka
+- [Jadwal Sholat Kabupaten Pangandaran](https://appngaji.com/jadwal-sholat/kabupaten-pangandaran/): Jawa Barat, WIB, dihitung di Parigi
+- [Jadwal Sholat Kabupaten Purwakarta](https://appngaji.com/jadwal-sholat/kabupaten-purwakarta/): Jawa Barat, WIB, dihitung di Purwakarta
+- [Jadwal Sholat Kabupaten Subang](https://appngaji.com/jadwal-sholat/kabupaten-subang/): Jawa Barat, WIB, dihitung di Subang
+- [Jadwal Sholat Kabupaten Sukabumi](https://appngaji.com/jadwal-sholat/kabupaten-sukabumi/): Jawa Barat, WIB, dihitung di Palabuhanratu
+- [Jadwal Sholat Kabupaten Sumedang](https://appngaji.com/jadwal-sholat/kabupaten-sumedang/): Jawa Barat, WIB, dihitung di Sumedang Utara
+- [Jadwal Sholat Kabupaten Tasikmalaya](https://appngaji.com/jadwal-sholat/kabupaten-tasikmalaya/): Jawa Barat, WIB, dihitung di Singaparna
+- [Jadwal Sholat Kota Bandung](https://appngaji.com/jadwal-sholat/kota-bandung/): Jawa Barat, WIB, dihitung di Bandung
+- [Jadwal Sholat Kota Banjar](https://appngaji.com/jadwal-sholat/kota-banjar/): Jawa Barat, WIB, dihitung di Banjar
+- [Jadwal Sholat Kota Bekasi](https://appngaji.com/jadwal-sholat/kota-bekasi/): Jawa Barat, WIB, dihitung di Bekasi
+- [Jadwal Sholat Kota Bogor](https://appngaji.com/jadwal-sholat/kota-bogor/): Jawa Barat, WIB, dihitung di Bogor
+- [Jadwal Sholat Kota Cimahi](https://appngaji.com/jadwal-sholat/kota-cimahi/): Jawa Barat, WIB, dihitung di Cimahi
+- [Jadwal Sholat Kota Cirebon](https://appngaji.com/jadwal-sholat/kota-cirebon/): Jawa Barat, WIB, dihitung di Cirebon
+- [Jadwal Sholat Kota Depok](https://appngaji.com/jadwal-sholat/kota-depok/): Jawa Barat, WIB, dihitung di Depok
+- [Jadwal Sholat Kota Sukabumi](https://appngaji.com/jadwal-sholat/kota-sukabumi/): Jawa Barat, WIB, dihitung di Sukabumi
+- [Jadwal Sholat Kota Tasikmalaya](https://appngaji.com/jadwal-sholat/kota-tasikmalaya/): Jawa Barat, WIB, dihitung di Tasikmalaya
+- [Jadwal Sholat Kabupaten Banjarnegara](https://appngaji.com/jadwal-sholat/kabupaten-banjarnegara/): Jawa Tengah, WIB, dihitung di Banjarnegara
+- [Jadwal Sholat Kabupaten Banyumas](https://appngaji.com/jadwal-sholat/kabupaten-banyumas/): Jawa Tengah, WIB, dihitung di Purwokerto
+- [Jadwal Sholat Kabupaten Batang](https://appngaji.com/jadwal-sholat/kabupaten-batang/): Jawa Tengah, WIB, dihitung di Batang
+- [Jadwal Sholat Kabupaten Blora](https://appngaji.com/jadwal-sholat/kabupaten-blora/): Jawa Tengah, WIB, dihitung di Blora
+- [Jadwal Sholat Kabupaten Boyolali](https://appngaji.com/jadwal-sholat/kabupaten-boyolali/): Jawa Tengah, WIB, dihitung di Boyolali
+- [Jadwal Sholat Kabupaten Brebes](https://appngaji.com/jadwal-sholat/kabupaten-brebes/): Jawa Tengah, WIB, dihitung di Brebes
+- [Jadwal Sholat Kabupaten Cilacap](https://appngaji.com/jadwal-sholat/kabupaten-cilacap/): Jawa Tengah, WIB, dihitung di Cilacap
+- [Jadwal Sholat Kabupaten Demak](https://appngaji.com/jadwal-sholat/kabupaten-demak/): Jawa Tengah, WIB, dihitung di Demak
+- [Jadwal Sholat Kabupaten Grobogan](https://appngaji.com/jadwal-sholat/kabupaten-grobogan/): Jawa Tengah, WIB, dihitung di Purwodadi
+- [Jadwal Sholat Kabupaten Jepara](https://appngaji.com/jadwal-sholat/kabupaten-jepara/): Jawa Tengah, WIB, dihitung di Jepara
+- [Jadwal Sholat Kabupaten Karanganyar](https://appngaji.com/jadwal-sholat/kabupaten-karanganyar/): Jawa Tengah, WIB, dihitung di Karanganyar
+- [Jadwal Sholat Kabupaten Kebumen](https://appngaji.com/jadwal-sholat/kabupaten-kebumen/): Jawa Tengah, WIB, dihitung di Kebumen
+- [Jadwal Sholat Kabupaten Kendal](https://appngaji.com/jadwal-sholat/kabupaten-kendal/): Jawa Tengah, WIB, dihitung di Kendal
+- [Jadwal Sholat Kabupaten Klaten](https://appngaji.com/jadwal-sholat/kabupaten-klaten/): Jawa Tengah, WIB, dihitung di Klaten
+- [Jadwal Sholat Kabupaten Kudus](https://appngaji.com/jadwal-sholat/kabupaten-kudus/): Jawa Tengah, WIB, dihitung di Kudus
+- [Jadwal Sholat Kabupaten Magelang](https://appngaji.com/jadwal-sholat/kabupaten-magelang/): Jawa Tengah, WIB, dihitung di Mungkid
+- [Jadwal Sholat Kabupaten Pati](https://appngaji.com/jadwal-sholat/kabupaten-pati/): Jawa Tengah, WIB, dihitung di Pati
+- [Jadwal Sholat Kabupaten Pekalongan](https://appngaji.com/jadwal-sholat/kabupaten-pekalongan/): Jawa Tengah, WIB, dihitung di Kajen
+- [Jadwal Sholat Kabupaten Pemalang](https://appngaji.com/jadwal-sholat/kabupaten-pemalang/): Jawa Tengah, WIB, dihitung di Pemalang
+- [Jadwal Sholat Kabupaten Purbalingga](https://appngaji.com/jadwal-sholat/kabupaten-purbalingga/): Jawa Tengah, WIB, dihitung di Purbalingga
+- [Jadwal Sholat Kabupaten Purworejo](https://appngaji.com/jadwal-sholat/kabupaten-purworejo/): Jawa Tengah, WIB, dihitung di Purworejo
+- [Jadwal Sholat Kabupaten Rembang](https://appngaji.com/jadwal-sholat/kabupaten-rembang/): Jawa Tengah, WIB, dihitung di Rembang
+- [Jadwal Sholat Kabupaten Semarang](https://appngaji.com/jadwal-sholat/kabupaten-semarang/): Jawa Tengah, WIB, dihitung di Ungaran
+- [Jadwal Sholat Kabupaten Sragen](https://appngaji.com/jadwal-sholat/kabupaten-sragen/): Jawa Tengah, WIB, dihitung di Sragen
+- [Jadwal Sholat Kabupaten Sukoharjo](https://appngaji.com/jadwal-sholat/kabupaten-sukoharjo/): Jawa Tengah, WIB, dihitung di Sukoharjo
+- [Jadwal Sholat Kabupaten Tegal](https://appngaji.com/jadwal-sholat/kabupaten-tegal/): Jawa Tengah, WIB, dihitung di Slawi
+- [Jadwal Sholat Kabupaten Temanggung](https://appngaji.com/jadwal-sholat/kabupaten-temanggung/): Jawa Tengah, WIB, dihitung di Temanggung
+- [Jadwal Sholat Kabupaten Wonogiri](https://appngaji.com/jadwal-sholat/kabupaten-wonogiri/): Jawa Tengah, WIB, dihitung di Wonogiri
+- [Jadwal Sholat Kabupaten Wonosobo](https://appngaji.com/jadwal-sholat/kabupaten-wonosobo/): Jawa Tengah, WIB, dihitung di Wonosobo
+- [Jadwal Sholat Kota Magelang](https://appngaji.com/jadwal-sholat/kota-magelang/): Jawa Tengah, WIB, dihitung di Magelang
+- [Jadwal Sholat Kota Pekalongan](https://appngaji.com/jadwal-sholat/kota-pekalongan/): Jawa Tengah, WIB, dihitung di Pekalongan
+- [Jadwal Sholat Kota Salatiga](https://appngaji.com/jadwal-sholat/kota-salatiga/): Jawa Tengah, WIB, dihitung di Salatiga
+- [Jadwal Sholat Kota Semarang](https://appngaji.com/jadwal-sholat/kota-semarang/): Jawa Tengah, WIB, dihitung di Semarang
+- [Jadwal Sholat Kota Surakarta](https://appngaji.com/jadwal-sholat/kota-surakarta/): Jawa Tengah, WIB, dihitung di Surakarta
+- [Jadwal Sholat Kota Tegal](https://appngaji.com/jadwal-sholat/kota-tegal/): Jawa Tengah, WIB, dihitung di Tegal
+- [Jadwal Sholat Kabupaten Bantul](https://appngaji.com/jadwal-sholat/kabupaten-bantul/): DI Yogyakarta, WIB, dihitung di Bantul
+- [Jadwal Sholat Kabupaten Gunungkidul](https://appngaji.com/jadwal-sholat/kabupaten-gunungkidul/): DI Yogyakarta, WIB, dihitung di Wonosari
+- [Jadwal Sholat Kabupaten Kulon Progo](https://appngaji.com/jadwal-sholat/kabupaten-kulon-progo/): DI Yogyakarta, WIB, dihitung di Wates
+- [Jadwal Sholat Kabupaten Sleman](https://appngaji.com/jadwal-sholat/kabupaten-sleman/): DI Yogyakarta, WIB, dihitung di Sleman
+- [Jadwal Sholat Kota Yogyakarta](https://appngaji.com/jadwal-sholat/kota-yogyakarta/): DI Yogyakarta, WIB, dihitung di Yogyakarta
+- [Jadwal Sholat Kabupaten Bangkalan](https://appngaji.com/jadwal-sholat/kabupaten-bangkalan/): Jawa Timur, WIB, dihitung di Bangkalan
+- [Jadwal Sholat Kabupaten Banyuwangi](https://appngaji.com/jadwal-sholat/kabupaten-banyuwangi/): Jawa Timur, WIB, dihitung di Banyuwangi
+- [Jadwal Sholat Kabupaten Blitar](https://appngaji.com/jadwal-sholat/kabupaten-blitar/): Jawa Timur, WIB, dihitung di Kanigoro
+- [Jadwal Sholat Kabupaten Bojonegoro](https://appngaji.com/jadwal-sholat/kabupaten-bojonegoro/): Jawa Timur, WIB, dihitung di Bojonegoro
+- [Jadwal Sholat Kabupaten Bondowoso](https://appngaji.com/jadwal-sholat/kabupaten-bondowoso/): Jawa Timur, WIB, dihitung di Bondowoso
+- [Jadwal Sholat Kabupaten Gresik](https://appngaji.com/jadwal-sholat/kabupaten-gresik/): Jawa Timur, WIB, dihitung di Gresik
+- [Jadwal Sholat Kabupaten Jember](https://appngaji.com/jadwal-sholat/kabupaten-jember/): Jawa Timur, WIB, dihitung di Jember
+- [Jadwal Sholat Kabupaten Jombang](https://appngaji.com/jadwal-sholat/kabupaten-jombang/): Jawa Timur, WIB, dihitung di Jombang
+- [Jadwal Sholat Kabupaten Kediri](https://appngaji.com/jadwal-sholat/kabupaten-kediri/): Jawa Timur, WIB, dihitung di Ngasem
+- [Jadwal Sholat Kabupaten Lamongan](https://appngaji.com/jadwal-sholat/kabupaten-lamongan/): Jawa Timur, WIB, dihitung di Lamongan
+- [Jadwal Sholat Kabupaten Lumajang](https://appngaji.com/jadwal-sholat/kabupaten-lumajang/): Jawa Timur, WIB, dihitung di Lumajang
+- [Jadwal Sholat Kabupaten Madiun](https://appngaji.com/jadwal-sholat/kabupaten-madiun/): Jawa Timur, WIB, dihitung di Caruban
+- [Jadwal Sholat Kabupaten Magetan](https://appngaji.com/jadwal-sholat/kabupaten-magetan/): Jawa Timur, WIB, dihitung di Magetan
+- [Jadwal Sholat Kabupaten Malang](https://appngaji.com/jadwal-sholat/kabupaten-malang/): Jawa Timur, WIB, dihitung di Kepanjen
+- [Jadwal Sholat Kabupaten Mojokerto](https://appngaji.com/jadwal-sholat/kabupaten-mojokerto/): Jawa Timur, WIB, dihitung di Mojosari
+- [Jadwal Sholat Kabupaten Nganjuk](https://appngaji.com/jadwal-sholat/kabupaten-nganjuk/): Jawa Timur, WIB, dihitung di Nganjuk
+- [Jadwal Sholat Kabupaten Ngawi](https://appngaji.com/jadwal-sholat/kabupaten-ngawi/): Jawa Timur, WIB, dihitung di Ngawi
+- [Jadwal Sholat Kabupaten Pacitan](https://appngaji.com/jadwal-sholat/kabupaten-pacitan/): Jawa Timur, WIB, dihitung di Pacitan
+- [Jadwal Sholat Kabupaten Pamekasan](https://appngaji.com/jadwal-sholat/kabupaten-pamekasan/): Jawa Timur, WIB, dihitung di Pamekasan
+- [Jadwal Sholat Kabupaten Pasuruan](https://appngaji.com/jadwal-sholat/kabupaten-pasuruan/): Jawa Timur, WIB, dihitung di Bangil
+- [Jadwal Sholat Kabupaten Ponorogo](https://appngaji.com/jadwal-sholat/kabupaten-ponorogo/): Jawa Timur, WIB, dihitung di Ponorogo
+- [Jadwal Sholat Kabupaten Probolinggo](https://appngaji.com/jadwal-sholat/kabupaten-probolinggo/): Jawa Timur, WIB, dihitung di Kraksaan
+- [Jadwal Sholat Kabupaten Sampang](https://appngaji.com/jadwal-sholat/kabupaten-sampang/): Jawa Timur, WIB, dihitung di Sampang
+- [Jadwal Sholat Kabupaten Sidoarjo](https://appngaji.com/jadwal-sholat/kabupaten-sidoarjo/): Jawa Timur, WIB, dihitung di Sidoarjo
+- [Jadwal Sholat Kabupaten Situbondo](https://appngaji.com/jadwal-sholat/kabupaten-situbondo/): Jawa Timur, WIB, dihitung di Situbondo
+- [Jadwal Sholat Kabupaten Sumenep](https://appngaji.com/jadwal-sholat/kabupaten-sumenep/): Jawa Timur, WIB, dihitung di Sumenep
+- [Jadwal Sholat Kabupaten Trenggalek](https://appngaji.com/jadwal-sholat/kabupaten-trenggalek/): Jawa Timur, WIB, dihitung di Trenggalek
+- [Jadwal Sholat Kabupaten Tuban](https://appngaji.com/jadwal-sholat/kabupaten-tuban/): Jawa Timur, WIB, dihitung di Tuban
+- [Jadwal Sholat Kabupaten Tulungagung](https://appngaji.com/jadwal-sholat/kabupaten-tulungagung/): Jawa Timur, WIB, dihitung di Tulungagung
+- [Jadwal Sholat Kota Batu](https://appngaji.com/jadwal-sholat/kota-batu/): Jawa Timur, WIB, dihitung di Batu
+- [Jadwal Sholat Kota Blitar](https://appngaji.com/jadwal-sholat/kota-blitar/): Jawa Timur, WIB, dihitung di Blitar
+- [Jadwal Sholat Kota Kediri](https://appngaji.com/jadwal-sholat/kota-kediri/): Jawa Timur, WIB, dihitung di Kediri
+- [Jadwal Sholat Kota Madiun](https://appngaji.com/jadwal-sholat/kota-madiun/): Jawa Timur, WIB, dihitung di Madiun
+- [Jadwal Sholat Kota Malang](https://appngaji.com/jadwal-sholat/kota-malang/): Jawa Timur, WIB, dihitung di Malang
+- [Jadwal Sholat Kota Mojokerto](https://appngaji.com/jadwal-sholat/kota-mojokerto/): Jawa Timur, WIB, dihitung di Mojokerto
+- [Jadwal Sholat Kota Pasuruan](https://appngaji.com/jadwal-sholat/kota-pasuruan/): Jawa Timur, WIB, dihitung di Pasuruan
+- [Jadwal Sholat Kota Probolinggo](https://appngaji.com/jadwal-sholat/kota-probolinggo/): Jawa Timur, WIB, dihitung di Probolinggo
+- [Jadwal Sholat Kota Surabaya](https://appngaji.com/jadwal-sholat/kota-surabaya/): Jawa Timur, WIB, dihitung di Surabaya
+- [Jadwal Sholat Kabupaten Lebak](https://appngaji.com/jadwal-sholat/kabupaten-lebak/): Banten, WIB, dihitung di Rangkasbitung
+- [Jadwal Sholat Kabupaten Pandeglang](https://appngaji.com/jadwal-sholat/kabupaten-pandeglang/): Banten, WIB, dihitung di Pandeglang
+- [Jadwal Sholat Kabupaten Serang](https://appngaji.com/jadwal-sholat/kabupaten-serang/): Banten, WIB, dihitung di Ciruas
+- [Jadwal Sholat Kabupaten Tangerang](https://appngaji.com/jadwal-sholat/kabupaten-tangerang/): Banten, WIB, dihitung di Tigaraksa
+- [Jadwal Sholat Kota Cilegon](https://appngaji.com/jadwal-sholat/kota-cilegon/): Banten, WIB, dihitung di Cilegon
+- [Jadwal Sholat Kota Serang](https://appngaji.com/jadwal-sholat/kota-serang/): Banten, WIB, dihitung di Serang
+- [Jadwal Sholat Kota Tangerang](https://appngaji.com/jadwal-sholat/kota-tangerang/): Banten, WIB, dihitung di Tangerang
+- [Jadwal Sholat Kota Tangerang Selatan](https://appngaji.com/jadwal-sholat/kota-tangerang-selatan/): Banten, WIB, dihitung di Tangerang Selatan
+- [Jadwal Sholat Kabupaten Badung](https://appngaji.com/jadwal-sholat/kabupaten-badung/): Bali, WITA, dihitung di Mangupura
+- [Jadwal Sholat Kabupaten Bangli](https://appngaji.com/jadwal-sholat/kabupaten-bangli/): Bali, WITA, dihitung di Bangli
+- [Jadwal Sholat Kabupaten Buleleng](https://appngaji.com/jadwal-sholat/kabupaten-buleleng/): Bali, WITA, dihitung di Singaraja
+- [Jadwal Sholat Kabupaten Gianyar](https://appngaji.com/jadwal-sholat/kabupaten-gianyar/): Bali, WITA, dihitung di Gianyar
+- [Jadwal Sholat Kabupaten Jembrana](https://appngaji.com/jadwal-sholat/kabupaten-jembrana/): Bali, WITA, dihitung di Negara
+- [Jadwal Sholat Kabupaten Karangasem](https://appngaji.com/jadwal-sholat/kabupaten-karangasem/): Bali, WITA, dihitung di Amlapura
+- [Jadwal Sholat Kabupaten Klungkung](https://appngaji.com/jadwal-sholat/kabupaten-klungkung/): Bali, WITA, dihitung di Semarapura
+- [Jadwal Sholat Kabupaten Tabanan](https://appngaji.com/jadwal-sholat/kabupaten-tabanan/): Bali, WITA, dihitung di Tabanan
+- [Jadwal Sholat Kota Denpasar](https://appngaji.com/jadwal-sholat/kota-denpasar/): Bali, WITA, dihitung di Denpasar
+- [Jadwal Sholat Kabupaten Bima](https://appngaji.com/jadwal-sholat/kabupaten-bima/): Nusa Tenggara Barat, WITA, dihitung di Woha
+- [Jadwal Sholat Kabupaten Dompu](https://appngaji.com/jadwal-sholat/kabupaten-dompu/): Nusa Tenggara Barat, WITA, dihitung di Dompu
+- [Jadwal Sholat Kabupaten Lombok Barat](https://appngaji.com/jadwal-sholat/kabupaten-lombok-barat/): Nusa Tenggara Barat, WITA, dihitung di Gerung
+- [Jadwal Sholat Kabupaten Lombok Tengah](https://appngaji.com/jadwal-sholat/kabupaten-lombok-tengah/): Nusa Tenggara Barat, WITA, dihitung di Praya
+- [Jadwal Sholat Kabupaten Lombok Timur](https://appngaji.com/jadwal-sholat/kabupaten-lombok-timur/): Nusa Tenggara Barat, WITA, dihitung di Selong
+- [Jadwal Sholat Kabupaten Lombok Utara](https://appngaji.com/jadwal-sholat/kabupaten-lombok-utara/): Nusa Tenggara Barat, WITA, dihitung di Tanjung
+- [Jadwal Sholat Kabupaten Sumbawa](https://appngaji.com/jadwal-sholat/kabupaten-sumbawa/): Nusa Tenggara Barat, WITA, dihitung di Sumbawa Besar
+- [Jadwal Sholat Kabupaten Sumbawa Barat](https://appngaji.com/jadwal-sholat/kabupaten-sumbawa-barat/): Nusa Tenggara Barat, WITA, dihitung di Taliwang
+- [Jadwal Sholat Kota Bima](https://appngaji.com/jadwal-sholat/kota-bima/): Nusa Tenggara Barat, WITA, dihitung di Bima
+- [Jadwal Sholat Kota Mataram](https://appngaji.com/jadwal-sholat/kota-mataram/): Nusa Tenggara Barat, WITA, dihitung di Mataram
+- [Jadwal Sholat Kabupaten Alor](https://appngaji.com/jadwal-sholat/kabupaten-alor/): Nusa Tenggara Timur, WITA, dihitung di Kalabahi
+- [Jadwal Sholat Kabupaten Belu](https://appngaji.com/jadwal-sholat/kabupaten-belu/): Nusa Tenggara Timur, WITA, dihitung di Atambua
+- [Jadwal Sholat Kabupaten Ende](https://appngaji.com/jadwal-sholat/kabupaten-ende/): Nusa Tenggara Timur, WITA, dihitung di Ende
+- [Jadwal Sholat Kabupaten Flores Timur](https://appngaji.com/jadwal-sholat/kabupaten-flores-timur/): Nusa Tenggara Timur, WITA, dihitung di Larantuka
+- [Jadwal Sholat Kabupaten Kupang](https://appngaji.com/jadwal-sholat/kabupaten-kupang/): Nusa Tenggara Timur, WITA, dihitung di Oelamasi
+- [Jadwal Sholat Kabupaten Lembata](https://appngaji.com/jadwal-sholat/kabupaten-lembata/): Nusa Tenggara Timur, WITA, dihitung di Lewoleba
+- [Jadwal Sholat Kabupaten Malaka](https://appngaji.com/jadwal-sholat/kabupaten-malaka/): Nusa Tenggara Timur, WITA, dihitung di Betun
+- [Jadwal Sholat Kabupaten Manggarai](https://appngaji.com/jadwal-sholat/kabupaten-manggarai/): Nusa Tenggara Timur, WITA, dihitung di Ruteng
+- [Jadwal Sholat Kabupaten Manggarai Barat](https://appngaji.com/jadwal-sholat/kabupaten-manggarai-barat/): Nusa Tenggara Timur, WITA, dihitung di Labuan Bajo
+- [Jadwal Sholat Kabupaten Manggarai Timur](https://appngaji.com/jadwal-sholat/kabupaten-manggarai-timur/): Nusa Tenggara Timur, WITA, dihitung di Borong
+- [Jadwal Sholat Kabupaten Nagekeo](https://appngaji.com/jadwal-sholat/kabupaten-nagekeo/): Nusa Tenggara Timur, WITA, dihitung di Mbay
+- [Jadwal Sholat Kabupaten Ngada](https://appngaji.com/jadwal-sholat/kabupaten-ngada/): Nusa Tenggara Timur, WITA, dihitung di Bajawa
+- [Jadwal Sholat Kabupaten Rote Ndao](https://appngaji.com/jadwal-sholat/kabupaten-rote-ndao/): Nusa Tenggara Timur, WITA, dihitung di Baa
+- [Jadwal Sholat Kabupaten Sabu Raijua](https://appngaji.com/jadwal-sholat/kabupaten-sabu-raijua/): Nusa Tenggara Timur, WITA, dihitung di Seba
+- [Jadwal Sholat Kabupaten Sikka](https://appngaji.com/jadwal-sholat/kabupaten-sikka/): Nusa Tenggara Timur, WITA, dihitung di Maumere
+- [Jadwal Sholat Kabupaten Sumba Barat](https://appngaji.com/jadwal-sholat/kabupaten-sumba-barat/): Nusa Tenggara Timur, WITA, dihitung di Waikabubak
+- [Jadwal Sholat Kabupaten Sumba Barat Daya](https://appngaji.com/jadwal-sholat/kabupaten-sumba-barat-daya/): Nusa Tenggara Timur, WITA, dihitung di Tambolaka
+- [Jadwal Sholat Kabupaten Sumba Tengah](https://appngaji.com/jadwal-sholat/kabupaten-sumba-tengah/): Nusa Tenggara Timur, WITA, dihitung di Waibakul
+- [Jadwal Sholat Kabupaten Sumba Timur](https://appngaji.com/jadwal-sholat/kabupaten-sumba-timur/): Nusa Tenggara Timur, WITA, dihitung di Waingapu
+- [Jadwal Sholat Kabupaten Timor Tengah Selatan](https://appngaji.com/jadwal-sholat/kabupaten-timor-tengah-selatan/): Nusa Tenggara Timur, WITA, dihitung di Soe
+- [Jadwal Sholat Kabupaten Timor Tengah Utara](https://appngaji.com/jadwal-sholat/kabupaten-timor-tengah-utara/): Nusa Tenggara Timur, WITA, dihitung di Kefamenanu
+- [Jadwal Sholat Kota Kupang](https://appngaji.com/jadwal-sholat/kota-kupang/): Nusa Tenggara Timur, WITA, dihitung di Kupang
+- [Jadwal Sholat Kabupaten Bengkayang](https://appngaji.com/jadwal-sholat/kabupaten-bengkayang/): Kalimantan Barat, WIB, dihitung di Bengkayang
+- [Jadwal Sholat Kabupaten Kapuas Hulu](https://appngaji.com/jadwal-sholat/kabupaten-kapuas-hulu/): Kalimantan Barat, WIB, dihitung di Putussibau
+- [Jadwal Sholat Kabupaten Kayong Utara](https://appngaji.com/jadwal-sholat/kabupaten-kayong-utara/): Kalimantan Barat, WIB, dihitung di Sukadana
+- [Jadwal Sholat Kabupaten Ketapang](https://appngaji.com/jadwal-sholat/kabupaten-ketapang/): Kalimantan Barat, WIB, dihitung di Ketapang
+- [Jadwal Sholat Kabupaten Kubu Raya](https://appngaji.com/jadwal-sholat/kabupaten-kubu-raya/): Kalimantan Barat, WIB, dihitung di Sungai Raya
+- [Jadwal Sholat Kabupaten Landak](https://appngaji.com/jadwal-sholat/kabupaten-landak/): Kalimantan Barat, WIB, dihitung di Ngabang
+- [Jadwal Sholat Kabupaten Melawi](https://appngaji.com/jadwal-sholat/kabupaten-melawi/): Kalimantan Barat, WIB, dihitung di Nanga Pinoh
+- [Jadwal Sholat Kabupaten Mempawah](https://appngaji.com/jadwal-sholat/kabupaten-mempawah/): Kalimantan Barat, WIB, dihitung di Mempawah
+- [Jadwal Sholat Kabupaten Sambas](https://appngaji.com/jadwal-sholat/kabupaten-sambas/): Kalimantan Barat, WIB, dihitung di Sambas
+- [Jadwal Sholat Kabupaten Sanggau](https://appngaji.com/jadwal-sholat/kabupaten-sanggau/): Kalimantan Barat, WIB, dihitung di Sanggau
+- [Jadwal Sholat Kabupaten Sekadau](https://appngaji.com/jadwal-sholat/kabupaten-sekadau/): Kalimantan Barat, WIB, dihitung di Sekadau
+- [Jadwal Sholat Kabupaten Sintang](https://appngaji.com/jadwal-sholat/kabupaten-sintang/): Kalimantan Barat, WIB, dihitung di Sintang
+- [Jadwal Sholat Kota Pontianak](https://appngaji.com/jadwal-sholat/kota-pontianak/): Kalimantan Barat, WIB, dihitung di Pontianak
+- [Jadwal Sholat Kota Singkawang](https://appngaji.com/jadwal-sholat/kota-singkawang/): Kalimantan Barat, WIB, dihitung di Singkawang
+- [Jadwal Sholat Kabupaten Barito Selatan](https://appngaji.com/jadwal-sholat/kabupaten-barito-selatan/): Kalimantan Tengah, WIB, dihitung di Buntok
+- [Jadwal Sholat Kabupaten Barito Timur](https://appngaji.com/jadwal-sholat/kabupaten-barito-timur/): Kalimantan Tengah, WIB, dihitung di Tamiang Layang
+- [Jadwal Sholat Kabupaten Barito Utara](https://appngaji.com/jadwal-sholat/kabupaten-barito-utara/): Kalimantan Tengah, WIB, dihitung di Muara Teweh
+- [Jadwal Sholat Kabupaten Gunung Mas](https://appngaji.com/jadwal-sholat/kabupaten-gunung-mas/): Kalimantan Tengah, WIB, dihitung di Kuala Kurun
+- [Jadwal Sholat Kabupaten Kapuas](https://appngaji.com/jadwal-sholat/kabupaten-kapuas/): Kalimantan Tengah, WIB, dihitung di Kuala Kapuas
+- [Jadwal Sholat Kabupaten Katingan](https://appngaji.com/jadwal-sholat/kabupaten-katingan/): Kalimantan Tengah, WIB, dihitung di Kasongan
+- [Jadwal Sholat Kabupaten Kotawaringin Barat](https://appngaji.com/jadwal-sholat/kabupaten-kotawaringin-barat/): Kalimantan Tengah, WIB, dihitung di Pangkalan Bun
+- [Jadwal Sholat Kabupaten Kotawaringin Timur](https://appngaji.com/jadwal-sholat/kabupaten-kotawaringin-timur/): Kalimantan Tengah, WIB, dihitung di Sampit
+- [Jadwal Sholat Kabupaten Lamandau](https://appngaji.com/jadwal-sholat/kabupaten-lamandau/): Kalimantan Tengah, WIB, dihitung di Nanga Bulik
+- [Jadwal Sholat Kabupaten Murung Raya](https://appngaji.com/jadwal-sholat/kabupaten-murung-raya/): Kalimantan Tengah, WIB, dihitung di Puruk Cahu
+- [Jadwal Sholat Kabupaten Pulang Pisau](https://appngaji.com/jadwal-sholat/kabupaten-pulang-pisau/): Kalimantan Tengah, WIB, dihitung di Pulang Pisau
+- [Jadwal Sholat Kabupaten Seruyan](https://appngaji.com/jadwal-sholat/kabupaten-seruyan/): Kalimantan Tengah, WIB, dihitung di Kuala Pembuang
+- [Jadwal Sholat Kabupaten Sukamara](https://appngaji.com/jadwal-sholat/kabupaten-sukamara/): Kalimantan Tengah, WIB, dihitung di Sukamara
+- [Jadwal Sholat Kota Palangkaraya](https://appngaji.com/jadwal-sholat/kota-palangkaraya/): Kalimantan Tengah, WIB, dihitung di Palangka Raya
+- [Jadwal Sholat Kabupaten Balangan](https://appngaji.com/jadwal-sholat/kabupaten-balangan/): Kalimantan Selatan, WITA, dihitung di Paringin
+- [Jadwal Sholat Kabupaten Banjar](https://appngaji.com/jadwal-sholat/kabupaten-banjar/): Kalimantan Selatan, WITA, dihitung di Martapura
+- [Jadwal Sholat Kabupaten Barito Kuala](https://appngaji.com/jadwal-sholat/kabupaten-barito-kuala/): Kalimantan Selatan, WITA, dihitung di Marabahan
+- [Jadwal Sholat Kabupaten Hulu Sungai Selatan](https://appngaji.com/jadwal-sholat/kabupaten-hulu-sungai-selatan/): Kalimantan Selatan, WITA, dihitung di Kandangan
+- [Jadwal Sholat Kabupaten Hulu Sungai Tengah](https://appngaji.com/jadwal-sholat/kabupaten-hulu-sungai-tengah/): Kalimantan Selatan, WITA, dihitung di Barabai
+- [Jadwal Sholat Kabupaten Hulu Sungai Utara](https://appngaji.com/jadwal-sholat/kabupaten-hulu-sungai-utara/): Kalimantan Selatan, WITA, dihitung di Amuntai
+- [Jadwal Sholat Kabupaten Kotabaru](https://appngaji.com/jadwal-sholat/kabupaten-kotabaru/): Kalimantan Selatan, WITA, dihitung di Kotabaru
+- [Jadwal Sholat Kabupaten Tabalong](https://appngaji.com/jadwal-sholat/kabupaten-tabalong/): Kalimantan Selatan, WITA, dihitung di Tanjung
+- [Jadwal Sholat Kabupaten Tanah Bumbu](https://appngaji.com/jadwal-sholat/kabupaten-tanah-bumbu/): Kalimantan Selatan, WITA, dihitung di Batulicin
+- [Jadwal Sholat Kabupaten Tanah Laut](https://appngaji.com/jadwal-sholat/kabupaten-tanah-laut/): Kalimantan Selatan, WITA, dihitung di Pelaihari
+- [Jadwal Sholat Kabupaten Tapin](https://appngaji.com/jadwal-sholat/kabupaten-tapin/): Kalimantan Selatan, WITA, dihitung di Rantau
+- [Jadwal Sholat Kota Banjarbaru](https://appngaji.com/jadwal-sholat/kota-banjarbaru/): Kalimantan Selatan, WITA, dihitung di Banjarbaru
+- [Jadwal Sholat Kota Banjarmasin](https://appngaji.com/jadwal-sholat/kota-banjarmasin/): Kalimantan Selatan, WITA, dihitung di Banjarmasin
+- [Jadwal Sholat Kabupaten Berau](https://appngaji.com/jadwal-sholat/kabupaten-berau/): Kalimantan Timur, WITA, dihitung di Tanjung Redeb
+- [Jadwal Sholat Kabupaten Kutai Barat](https://appngaji.com/jadwal-sholat/kabupaten-kutai-barat/): Kalimantan Timur, WITA, dihitung di Sendawar
+- [Jadwal Sholat Kabupaten Kutai Kartanegara](https://appngaji.com/jadwal-sholat/kabupaten-kutai-kartanegara/): Kalimantan Timur, WITA, dihitung di Tenggarong
+- [Jadwal Sholat Kabupaten Kutai Timur](https://appngaji.com/jadwal-sholat/kabupaten-kutai-timur/): Kalimantan Timur, WITA, dihitung di Sangatta
+- [Jadwal Sholat Kabupaten Mahakam Ulu](https://appngaji.com/jadwal-sholat/kabupaten-mahakam-ulu/): Kalimantan Timur, WITA, dihitung di Ujoh Bilang
+- [Jadwal Sholat Kabupaten Paser](https://appngaji.com/jadwal-sholat/kabupaten-paser/): Kalimantan Timur, WITA, dihitung di Tana Paser
+- [Jadwal Sholat Kabupaten Penajam Paser Utara](https://appngaji.com/jadwal-sholat/kabupaten-penajam-paser-utara/): Kalimantan Timur, WITA, dihitung di Penajam
+- [Jadwal Sholat Kota Balikpapan](https://appngaji.com/jadwal-sholat/kota-balikpapan/): Kalimantan Timur, WITA, dihitung di Balikpapan
+- [Jadwal Sholat Kota Bontang](https://appngaji.com/jadwal-sholat/kota-bontang/): Kalimantan Timur, WITA, dihitung di Bontang
+- [Jadwal Sholat Kota Samarinda](https://appngaji.com/jadwal-sholat/kota-samarinda/): Kalimantan Timur, WITA, dihitung di Samarinda
+- [Jadwal Sholat Kabupaten Bulungan](https://appngaji.com/jadwal-sholat/kabupaten-bulungan/): Kalimantan Utara, WITA, dihitung di Tanjung Selor
+- [Jadwal Sholat Kabupaten Malinau](https://appngaji.com/jadwal-sholat/kabupaten-malinau/): Kalimantan Utara, WITA, dihitung di Malinau
+- [Jadwal Sholat Kabupaten Nunukan](https://appngaji.com/jadwal-sholat/kabupaten-nunukan/): Kalimantan Utara, WITA, dihitung di Nunukan
+- [Jadwal Sholat Kabupaten Tana Tidung](https://appngaji.com/jadwal-sholat/kabupaten-tana-tidung/): Kalimantan Utara, WITA, dihitung di Tideng Pale
+- [Jadwal Sholat Kota Tarakan](https://appngaji.com/jadwal-sholat/kota-tarakan/): Kalimantan Utara, WITA, dihitung di Tarakan
+- [Jadwal Sholat Kabupaten Bolaang Mongondow](https://appngaji.com/jadwal-sholat/kabupaten-bolaang-mongondow/): Sulawesi Utara, WITA, dihitung di Lolak
+- [Jadwal Sholat Kabupaten Bolaang Mongondow Selatan](https://appngaji.com/jadwal-sholat/kabupaten-bolaang-mongondow-selatan/): Sulawesi Utara, WITA, dihitung di Molibagu
+- [Jadwal Sholat Kabupaten Bolaang Mongondow Timur](https://appngaji.com/jadwal-sholat/kabupaten-bolaang-mongondow-timur/): Sulawesi Utara, WITA, dihitung di Tutuyan
+- [Jadwal Sholat Kabupaten Bolaang Mongondow Utara](https://appngaji.com/jadwal-sholat/kabupaten-bolaang-mongondow-utara/): Sulawesi Utara, WITA, dihitung di Boroko
+- [Jadwal Sholat Kabupaten Kep. Siau Tagulandang Biaro](https://appngaji.com/jadwal-sholat/kabupaten-kep-siau-tagulandang-biaro/): Sulawesi Utara, WITA, dihitung di Ondong Siau
+- [Jadwal Sholat Kabupaten Kepulauan Sangihe](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-sangihe/): Sulawesi Utara, WITA, dihitung di Tahuna
+- [Jadwal Sholat Kabupaten Kepulauan Talaud](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-talaud/): Sulawesi Utara, WITA, dihitung di Melonguane
+- [Jadwal Sholat Kabupaten Minahasa](https://appngaji.com/jadwal-sholat/kabupaten-minahasa/): Sulawesi Utara, WITA, dihitung di Tondano
+- [Jadwal Sholat Kabupaten Minahasa Selatan](https://appngaji.com/jadwal-sholat/kabupaten-minahasa-selatan/): Sulawesi Utara, WITA, dihitung di Amurang
+- [Jadwal Sholat Kabupaten Minahasa Tenggara](https://appngaji.com/jadwal-sholat/kabupaten-minahasa-tenggara/): Sulawesi Utara, WITA, dihitung di Ratahan
+- [Jadwal Sholat Kabupaten Minahasa Utara](https://appngaji.com/jadwal-sholat/kabupaten-minahasa-utara/): Sulawesi Utara, WITA, dihitung di Airmadidi
+- [Jadwal Sholat Kota Bitung](https://appngaji.com/jadwal-sholat/kota-bitung/): Sulawesi Utara, WITA, dihitung di Bitung
+- [Jadwal Sholat Kota Kotamobagu](https://appngaji.com/jadwal-sholat/kota-kotamobagu/): Sulawesi Utara, WITA, dihitung di Kotamobagu
+- [Jadwal Sholat Kota Manado](https://appngaji.com/jadwal-sholat/kota-manado/): Sulawesi Utara, WITA, dihitung di Manado
+- [Jadwal Sholat Kota Tomohon](https://appngaji.com/jadwal-sholat/kota-tomohon/): Sulawesi Utara, WITA, dihitung di Tomohon
+- [Jadwal Sholat Kabupaten Banggai](https://appngaji.com/jadwal-sholat/kabupaten-banggai/): Sulawesi Tengah, WITA, dihitung di Luwuk
+- [Jadwal Sholat Kabupaten Banggai Kepulauan](https://appngaji.com/jadwal-sholat/kabupaten-banggai-kepulauan/): Sulawesi Tengah, WITA, dihitung di Salakan
+- [Jadwal Sholat Kabupaten Banggai Laut](https://appngaji.com/jadwal-sholat/kabupaten-banggai-laut/): Sulawesi Tengah, WITA, dihitung di Banggai
+- [Jadwal Sholat Kabupaten Buol](https://appngaji.com/jadwal-sholat/kabupaten-buol/): Sulawesi Tengah, WITA, dihitung di Buol
+- [Jadwal Sholat Kabupaten Donggala](https://appngaji.com/jadwal-sholat/kabupaten-donggala/): Sulawesi Tengah, WITA, dihitung di Banawa
+- [Jadwal Sholat Kabupaten Morowali](https://appngaji.com/jadwal-sholat/kabupaten-morowali/): Sulawesi Tengah, WITA, dihitung di Bungku
+- [Jadwal Sholat Kabupaten Morowali Utara](https://appngaji.com/jadwal-sholat/kabupaten-morowali-utara/): Sulawesi Tengah, WITA, dihitung di Kolonodale
+- [Jadwal Sholat Kabupaten Parigi Moutong](https://appngaji.com/jadwal-sholat/kabupaten-parigi-moutong/): Sulawesi Tengah, WITA, dihitung di Parigi
+- [Jadwal Sholat Kabupaten Poso](https://appngaji.com/jadwal-sholat/kabupaten-poso/): Sulawesi Tengah, WITA, dihitung di Poso
+- [Jadwal Sholat Kabupaten Sigi](https://appngaji.com/jadwal-sholat/kabupaten-sigi/): Sulawesi Tengah, WITA, dihitung di Sigi Biromaru
+- [Jadwal Sholat Kabupaten Tojo Una Una](https://appngaji.com/jadwal-sholat/kabupaten-tojo-una-una/): Sulawesi Tengah, WITA, dihitung di Ampana
+- [Jadwal Sholat Kabupaten Toli-Toli](https://appngaji.com/jadwal-sholat/kabupaten-toli-toli/): Sulawesi Tengah, WITA, dihitung di Tolitoli
+- [Jadwal Sholat Kota Palu](https://appngaji.com/jadwal-sholat/kota-palu/): Sulawesi Tengah, WITA, dihitung di Palu
+- [Jadwal Sholat Kabupaten Bantaeng](https://appngaji.com/jadwal-sholat/kabupaten-bantaeng/): Sulawesi Selatan, WITA, dihitung di Bantaeng
+- [Jadwal Sholat Kabupaten Barru](https://appngaji.com/jadwal-sholat/kabupaten-barru/): Sulawesi Selatan, WITA, dihitung di Barru
+- [Jadwal Sholat Kabupaten Bone](https://appngaji.com/jadwal-sholat/kabupaten-bone/): Sulawesi Selatan, WITA, dihitung di Watampone
+- [Jadwal Sholat Kabupaten Bulukumba](https://appngaji.com/jadwal-sholat/kabupaten-bulukumba/): Sulawesi Selatan, WITA, dihitung di Bulukumba
+- [Jadwal Sholat Kabupaten Enrekang](https://appngaji.com/jadwal-sholat/kabupaten-enrekang/): Sulawesi Selatan, WITA, dihitung di Enrekang
+- [Jadwal Sholat Kabupaten Gowa](https://appngaji.com/jadwal-sholat/kabupaten-gowa/): Sulawesi Selatan, WITA, dihitung di Sungguminasa
+- [Jadwal Sholat Kabupaten Jeneponto](https://appngaji.com/jadwal-sholat/kabupaten-jeneponto/): Sulawesi Selatan, WITA, dihitung di Bontosunggu
+- [Jadwal Sholat Kabupaten Kepulauan Selayar](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-selayar/): Sulawesi Selatan, WITA, dihitung di Benteng
+- [Jadwal Sholat Kabupaten Luwu](https://appngaji.com/jadwal-sholat/kabupaten-luwu/): Sulawesi Selatan, WITA, dihitung di Belopa
+- [Jadwal Sholat Kabupaten Luwu Timur](https://appngaji.com/jadwal-sholat/kabupaten-luwu-timur/): Sulawesi Selatan, WITA, dihitung di Malili
+- [Jadwal Sholat Kabupaten Luwu Utara](https://appngaji.com/jadwal-sholat/kabupaten-luwu-utara/): Sulawesi Selatan, WITA, dihitung di Masamba
+- [Jadwal Sholat Kabupaten Maros](https://appngaji.com/jadwal-sholat/kabupaten-maros/): Sulawesi Selatan, WITA, dihitung di Turikale
+- [Jadwal Sholat Kabupaten Pangkajene dan Kepulauan](https://appngaji.com/jadwal-sholat/kabupaten-pangkajene-dan-kepulauan/): Sulawesi Selatan, WITA, dihitung di Pangkajene
+- [Jadwal Sholat Kabupaten Pinrang](https://appngaji.com/jadwal-sholat/kabupaten-pinrang/): Sulawesi Selatan, WITA, dihitung di Pinrang
+- [Jadwal Sholat Kabupaten Sidenreng Rappang](https://appngaji.com/jadwal-sholat/kabupaten-sidenreng-rappang/): Sulawesi Selatan, WITA, dihitung di Pangkajene Sidenreng
+- [Jadwal Sholat Kabupaten Sinjai](https://appngaji.com/jadwal-sholat/kabupaten-sinjai/): Sulawesi Selatan, WITA, dihitung di Balangnipa
+- [Jadwal Sholat Kabupaten Soppeng](https://appngaji.com/jadwal-sholat/kabupaten-soppeng/): Sulawesi Selatan, WITA, dihitung di Watansoppeng
+- [Jadwal Sholat Kabupaten Takalar](https://appngaji.com/jadwal-sholat/kabupaten-takalar/): Sulawesi Selatan, WITA, dihitung di Pattallassang
+- [Jadwal Sholat Kabupaten Tana Toraja](https://appngaji.com/jadwal-sholat/kabupaten-tana-toraja/): Sulawesi Selatan, WITA, dihitung di Makale
+- [Jadwal Sholat Kabupaten Toraja Utara](https://appngaji.com/jadwal-sholat/kabupaten-toraja-utara/): Sulawesi Selatan, WITA, dihitung di Rantepao
+- [Jadwal Sholat Kabupaten Wajo](https://appngaji.com/jadwal-sholat/kabupaten-wajo/): Sulawesi Selatan, WITA, dihitung di Sengkang
+- [Jadwal Sholat Kota Makassar](https://appngaji.com/jadwal-sholat/kota-makassar/): Sulawesi Selatan, WITA, dihitung di Makassar
+- [Jadwal Sholat Kota Palopo](https://appngaji.com/jadwal-sholat/kota-palopo/): Sulawesi Selatan, WITA, dihitung di Palopo
+- [Jadwal Sholat Kota Parepare](https://appngaji.com/jadwal-sholat/kota-parepare/): Sulawesi Selatan, WITA, dihitung di Parepare
+- [Jadwal Sholat Kabupaten Bombana](https://appngaji.com/jadwal-sholat/kabupaten-bombana/): Sulawesi Tenggara, WITA, dihitung di Rumbia
+- [Jadwal Sholat Kabupaten Buton](https://appngaji.com/jadwal-sholat/kabupaten-buton/): Sulawesi Tenggara, WITA, dihitung di Pasarwajo
+- [Jadwal Sholat Kabupaten Buton Selatan](https://appngaji.com/jadwal-sholat/kabupaten-buton-selatan/): Sulawesi Tenggara, WITA, dihitung di Batauga
+- [Jadwal Sholat Kabupaten Buton Tengah](https://appngaji.com/jadwal-sholat/kabupaten-buton-tengah/): Sulawesi Tenggara, WITA, dihitung di Labungkari
+- [Jadwal Sholat Kabupaten Buton Utara](https://appngaji.com/jadwal-sholat/kabupaten-buton-utara/): Sulawesi Tenggara, WITA, dihitung di Buranga
+- [Jadwal Sholat Kabupaten Kolaka](https://appngaji.com/jadwal-sholat/kabupaten-kolaka/): Sulawesi Tenggara, WITA, dihitung di Kolaka
+- [Jadwal Sholat Kabupaten Kolaka Timur](https://appngaji.com/jadwal-sholat/kabupaten-kolaka-timur/): Sulawesi Tenggara, WITA, dihitung di Tirawuta
+- [Jadwal Sholat Kabupaten Kolaka Utara](https://appngaji.com/jadwal-sholat/kabupaten-kolaka-utara/): Sulawesi Tenggara, WITA, dihitung di Lasusua
+- [Jadwal Sholat Kabupaten Konawe](https://appngaji.com/jadwal-sholat/kabupaten-konawe/): Sulawesi Tenggara, WITA, dihitung di Unaaha
+- [Jadwal Sholat Kabupaten Konawe Kepulauan](https://appngaji.com/jadwal-sholat/kabupaten-konawe-kepulauan/): Sulawesi Tenggara, WITA, dihitung di Langara
+- [Jadwal Sholat Kabupaten Konawe Selatan](https://appngaji.com/jadwal-sholat/kabupaten-konawe-selatan/): Sulawesi Tenggara, WITA, dihitung di Andolo
+- [Jadwal Sholat Kabupaten Konawe Utara](https://appngaji.com/jadwal-sholat/kabupaten-konawe-utara/): Sulawesi Tenggara, WITA, dihitung di Wanggudu
+- [Jadwal Sholat Kabupaten Muna](https://appngaji.com/jadwal-sholat/kabupaten-muna/): Sulawesi Tenggara, WITA, dihitung di Raha
+- [Jadwal Sholat Kabupaten Muna Barat](https://appngaji.com/jadwal-sholat/kabupaten-muna-barat/): Sulawesi Tenggara, WITA, dihitung di Sawerigadi
+- [Jadwal Sholat Kabupaten Wakatobi](https://appngaji.com/jadwal-sholat/kabupaten-wakatobi/): Sulawesi Tenggara, WITA, dihitung di Wangi-Wangi
+- [Jadwal Sholat Kota Bau Bau](https://appngaji.com/jadwal-sholat/kota-bau-bau/): Sulawesi Tenggara, WITA, dihitung di Bau-Bau
+- [Jadwal Sholat Kota Kendari](https://appngaji.com/jadwal-sholat/kota-kendari/): Sulawesi Tenggara, WITA, dihitung di Kendari
+- [Jadwal Sholat Kabupaten Boalemo](https://appngaji.com/jadwal-sholat/kabupaten-boalemo/): Gorontalo, WITA, dihitung di Tilamuta
+- [Jadwal Sholat Kabupaten Bone Bolango](https://appngaji.com/jadwal-sholat/kabupaten-bone-bolango/): Gorontalo, WITA, dihitung di Suwawa
+- [Jadwal Sholat Kabupaten Gorontalo](https://appngaji.com/jadwal-sholat/kabupaten-gorontalo/): Gorontalo, WITA, dihitung di Limboto
+- [Jadwal Sholat Kabupaten Gorontalo Utara](https://appngaji.com/jadwal-sholat/kabupaten-gorontalo-utara/): Gorontalo, WITA, dihitung di Kwandang
+- [Jadwal Sholat Kabupaten Pohuwato](https://appngaji.com/jadwal-sholat/kabupaten-pohuwato/): Gorontalo, WITA, dihitung di Marisa
+- [Jadwal Sholat Kota Gorontalo](https://appngaji.com/jadwal-sholat/kota-gorontalo/): Gorontalo, WITA, dihitung di Gorontalo
+- [Jadwal Sholat Kabupaten Majene](https://appngaji.com/jadwal-sholat/kabupaten-majene/): Sulawesi Barat, WITA, dihitung di Banggae
+- [Jadwal Sholat Kabupaten Mamasa](https://appngaji.com/jadwal-sholat/kabupaten-mamasa/): Sulawesi Barat, WITA, dihitung di Mamasa
+- [Jadwal Sholat Kabupaten Mamuju](https://appngaji.com/jadwal-sholat/kabupaten-mamuju/): Sulawesi Barat, WITA, dihitung di Mamuju
+- [Jadwal Sholat Kabupaten Mamuju Tengah](https://appngaji.com/jadwal-sholat/kabupaten-mamuju-tengah/): Sulawesi Barat, WITA, dihitung di Tobadak
+- [Jadwal Sholat Kabupaten Pasangkayu](https://appngaji.com/jadwal-sholat/kabupaten-pasangkayu/): Sulawesi Barat, WITA, dihitung di Pasangkayu
+- [Jadwal Sholat Kabupaten Polewali Mandar](https://appngaji.com/jadwal-sholat/kabupaten-polewali-mandar/): Sulawesi Barat, WITA, dihitung di Polewali
+- [Jadwal Sholat Kabupaten Buru](https://appngaji.com/jadwal-sholat/kabupaten-buru/): Maluku, WIT, dihitung di Namlea
+- [Jadwal Sholat Kabupaten Buru Selatan](https://appngaji.com/jadwal-sholat/kabupaten-buru-selatan/): Maluku, WIT, dihitung di Namrole
+- [Jadwal Sholat Kabupaten Kepulauan Aru](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-aru/): Maluku, WIT, dihitung di Dobo
+- [Jadwal Sholat Kabupaten Kepulauan Tanimbar](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-tanimbar/): Maluku, WIT, dihitung di Saumlaki
+- [Jadwal Sholat Kabupaten Maluku Barat Daya](https://appngaji.com/jadwal-sholat/kabupaten-maluku-barat-daya/): Maluku, WIT, dihitung di Tiakur
+- [Jadwal Sholat Kabupaten Maluku Tengah](https://appngaji.com/jadwal-sholat/kabupaten-maluku-tengah/): Maluku, WIT, dihitung di Masohi
+- [Jadwal Sholat Kabupaten Maluku Tenggara](https://appngaji.com/jadwal-sholat/kabupaten-maluku-tenggara/): Maluku, WIT, dihitung di Langgur
+- [Jadwal Sholat Kabupaten Seram Bagian Barat](https://appngaji.com/jadwal-sholat/kabupaten-seram-bagian-barat/): Maluku, WIT, dihitung di Piru
+- [Jadwal Sholat Kabupaten Seram Bagian Timur](https://appngaji.com/jadwal-sholat/kabupaten-seram-bagian-timur/): Maluku, WIT, dihitung di Bula
+- [Jadwal Sholat Kota Ambon](https://appngaji.com/jadwal-sholat/kota-ambon/): Maluku, WIT, dihitung di Ambon
+- [Jadwal Sholat Kota Tual](https://appngaji.com/jadwal-sholat/kota-tual/): Maluku, WIT, dihitung di Tual
+- [Jadwal Sholat Kabupaten Halmahera Barat](https://appngaji.com/jadwal-sholat/kabupaten-halmahera-barat/): Maluku Utara, WIT, dihitung di Jailolo
+- [Jadwal Sholat Kabupaten Halmahera Selatan](https://appngaji.com/jadwal-sholat/kabupaten-halmahera-selatan/): Maluku Utara, WIT, dihitung di Labuha
+- [Jadwal Sholat Kabupaten Halmahera Tengah](https://appngaji.com/jadwal-sholat/kabupaten-halmahera-tengah/): Maluku Utara, WIT, dihitung di Weda
+- [Jadwal Sholat Kabupaten Halmahera Timur](https://appngaji.com/jadwal-sholat/kabupaten-halmahera-timur/): Maluku Utara, WIT, dihitung di Maba
+- [Jadwal Sholat Kabupaten Halmahera Utara](https://appngaji.com/jadwal-sholat/kabupaten-halmahera-utara/): Maluku Utara, WIT, dihitung di Tobelo
+- [Jadwal Sholat Kabupaten Kepulauan Sula](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-sula/): Maluku Utara, WIT, dihitung di Sanana
+- [Jadwal Sholat Kabupaten Pulau Morotai](https://appngaji.com/jadwal-sholat/kabupaten-pulau-morotai/): Maluku Utara, WIT, dihitung di Daruba
+- [Jadwal Sholat Kabupaten Pulau Taliabu](https://appngaji.com/jadwal-sholat/kabupaten-pulau-taliabu/): Maluku Utara, WIT, dihitung di Bobong
+- [Jadwal Sholat Kota Ternate](https://appngaji.com/jadwal-sholat/kota-ternate/): Maluku Utara, WIT, dihitung di Ternate
+- [Jadwal Sholat Kota Tidore Kepulauan](https://appngaji.com/jadwal-sholat/kota-tidore-kepulauan/): Maluku Utara, WIT, dihitung di Tidore Kepulauan
+- [Jadwal Sholat Kabupaten Biak Numfor](https://appngaji.com/jadwal-sholat/kabupaten-biak-numfor/): Papua, WIT, dihitung di Biak
+- [Jadwal Sholat Kabupaten Jayapura](https://appngaji.com/jadwal-sholat/kabupaten-jayapura/): Papua, WIT, dihitung di Sentani
+- [Jadwal Sholat Kabupaten Keerom](https://appngaji.com/jadwal-sholat/kabupaten-keerom/): Papua, WIT, dihitung di Waris
+- [Jadwal Sholat Kabupaten Kepulauan Yapen](https://appngaji.com/jadwal-sholat/kabupaten-kepulauan-yapen/): Papua, WIT, dihitung di Serui
+- [Jadwal Sholat Kabupaten Mamberamo Raya](https://appngaji.com/jadwal-sholat/kabupaten-mamberamo-raya/): Papua, WIT, dihitung di Burmeso
+- [Jadwal Sholat Kabupaten Sarmi](https://appngaji.com/jadwal-sholat/kabupaten-sarmi/): Papua, WIT, dihitung di Sarmi
+- [Jadwal Sholat Kabupaten Supiori](https://appngaji.com/jadwal-sholat/kabupaten-supiori/): Papua, WIT, dihitung di Sorendiweri
+- [Jadwal Sholat Kabupaten Waropen](https://appngaji.com/jadwal-sholat/kabupaten-waropen/): Papua, WIT, dihitung di Botawa
+- [Jadwal Sholat Kota Jayapura](https://appngaji.com/jadwal-sholat/kota-jayapura/): Papua, WIT, dihitung di Jayapura
+- [Jadwal Sholat Kabupaten Fak Fak](https://appngaji.com/jadwal-sholat/kabupaten-fak-fak/): Papua Barat, WIT, dihitung di Fakfak
+- [Jadwal Sholat Kabupaten Kaimana](https://appngaji.com/jadwal-sholat/kabupaten-kaimana/): Papua Barat, WIT, dihitung di Kaimana
+- [Jadwal Sholat Kabupaten Manokwari](https://appngaji.com/jadwal-sholat/kabupaten-manokwari/): Papua Barat, WIT, dihitung di Manokwari
+- [Jadwal Sholat Kabupaten Manokwari Selatan](https://appngaji.com/jadwal-sholat/kabupaten-manokwari-selatan/): Papua Barat, WIT, dihitung di Ransiki
+- [Jadwal Sholat Kabupaten Pegunungan Arfak](https://appngaji.com/jadwal-sholat/kabupaten-pegunungan-arfak/): Papua Barat, WIT, dihitung di Anggi
+- [Jadwal Sholat Kabupaten Teluk Bintuni](https://appngaji.com/jadwal-sholat/kabupaten-teluk-bintuni/): Papua Barat, WIT, dihitung di Bintuni
+- [Jadwal Sholat Kabupaten Teluk Wondama](https://appngaji.com/jadwal-sholat/kabupaten-teluk-wondama/): Papua Barat, WIT, dihitung di Rasiei
+- [Jadwal Sholat Kabupaten Asmat](https://appngaji.com/jadwal-sholat/kabupaten-asmat/): Papua Selatan, WIT, dihitung di Agats
+- [Jadwal Sholat Kabupaten Boven Digoel](https://appngaji.com/jadwal-sholat/kabupaten-boven-digoel/): Papua Selatan, WIT, dihitung di Tanah Merah
+- [Jadwal Sholat Kabupaten Mappi](https://appngaji.com/jadwal-sholat/kabupaten-mappi/): Papua Selatan, WIT, dihitung di Kepi
+- [Jadwal Sholat Kabupaten Merauke](https://appngaji.com/jadwal-sholat/kabupaten-merauke/): Papua Selatan, WIT, dihitung di Merauke
+- [Jadwal Sholat Kabupaten Deiyai](https://appngaji.com/jadwal-sholat/kabupaten-deiyai/): Papua Tengah, WIT, dihitung di Tigi
+- [Jadwal Sholat Kabupaten Dogiyai](https://appngaji.com/jadwal-sholat/kabupaten-dogiyai/): Papua Tengah, WIT, dihitung di Kigamani
+- [Jadwal Sholat Kabupaten Intan Jaya](https://appngaji.com/jadwal-sholat/kabupaten-intan-jaya/): Papua Tengah, WIT, dihitung di Sugapa
+- [Jadwal Sholat Kabupaten Mimika](https://appngaji.com/jadwal-sholat/kabupaten-mimika/): Papua Tengah, WIT, dihitung di Timika
+- [Jadwal Sholat Kabupaten Nabire](https://appngaji.com/jadwal-sholat/kabupaten-nabire/): Papua Tengah, WIT, dihitung di Nabire
+- [Jadwal Sholat Kabupaten Paniai](https://appngaji.com/jadwal-sholat/kabupaten-paniai/): Papua Tengah, WIT, dihitung di Enarotali
+- [Jadwal Sholat Kabupaten Puncak](https://appngaji.com/jadwal-sholat/kabupaten-puncak/): Papua Tengah, WIT, dihitung di Ilaga
+- [Jadwal Sholat Kabupaten Puncak Jaya](https://appngaji.com/jadwal-sholat/kabupaten-puncak-jaya/): Papua Tengah, WIT, dihitung di Mulia
+- [Jadwal Sholat Kabupaten Jayawijaya](https://appngaji.com/jadwal-sholat/kabupaten-jayawijaya/): Papua Pegunungan, WIT, dihitung di Wamena
+- [Jadwal Sholat Kabupaten Lanny Jaya](https://appngaji.com/jadwal-sholat/kabupaten-lanny-jaya/): Papua Pegunungan, WIT, dihitung di Tiom
+- [Jadwal Sholat Kabupaten Mamberamo Tengah](https://appngaji.com/jadwal-sholat/kabupaten-mamberamo-tengah/): Papua Pegunungan, WIT, dihitung di Kobakma
+- [Jadwal Sholat Kabupaten Nduga](https://appngaji.com/jadwal-sholat/kabupaten-nduga/): Papua Pegunungan, WIT, dihitung di Kenyam
+- [Jadwal Sholat Kabupaten Pegunungan Bintang](https://appngaji.com/jadwal-sholat/kabupaten-pegunungan-bintang/): Papua Pegunungan, WIT, dihitung di Oksibil
+- [Jadwal Sholat Kabupaten Tolikara](https://appngaji.com/jadwal-sholat/kabupaten-tolikara/): Papua Pegunungan, WIT, dihitung di Karubaga
+- [Jadwal Sholat Kabupaten Yahukimo](https://appngaji.com/jadwal-sholat/kabupaten-yahukimo/): Papua Pegunungan, WIT, dihitung di Sumohai
+- [Jadwal Sholat Kabupaten Yalimo](https://appngaji.com/jadwal-sholat/kabupaten-yalimo/): Papua Pegunungan, WIT, dihitung di Elelim
+- [Jadwal Sholat Kabupaten Maybrat](https://appngaji.com/jadwal-sholat/kabupaten-maybrat/): Papua Barat Daya, WIT, dihitung di Kumurkek
+- [Jadwal Sholat Kabupaten Raja Ampat](https://appngaji.com/jadwal-sholat/kabupaten-raja-ampat/): Papua Barat Daya, WIT, dihitung di Waisai
+- [Jadwal Sholat Kabupaten Sorong](https://appngaji.com/jadwal-sholat/kabupaten-sorong/): Papua Barat Daya, WIT, dihitung di Aimas
+- [Jadwal Sholat Kabupaten Sorong Selatan](https://appngaji.com/jadwal-sholat/kabupaten-sorong-selatan/): Papua Barat Daya, WIT, dihitung di Teminabuan
+- [Jadwal Sholat Kabupaten Tambrauw](https://appngaji.com/jadwal-sholat/kabupaten-tambrauw/): Papua Barat Daya, WIT, dihitung di Fef
+- [Jadwal Sholat Kota Sorong](https://appngaji.com/jadwal-sholat/kota-sorong/): Papua Barat Daya, WIT, dihitung di Sorong
 
 ## Surat
 

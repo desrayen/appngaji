@@ -27,6 +27,7 @@ const sidik = (...bagian) =>
 
 const surat = json("data/surat.json");
 const juz = json("data/juz.json");
+const wilayah = json("data/kota.json");
 const ayatCache = new Map();
 const tafsirCache = new Map();
 const ayat = (no) => ayatCache.get(no) ?? ayatCache.set(no, json(`data/surat/${no}.json`)).get(no);
@@ -88,7 +89,7 @@ const totalAyat = surat.reduce((n, s) => n + s.ayat, 0);
 const baris = [
   "# AppNgaji",
   "",
-  `> Al-Qur'an digital berbahasa Indonesia: teks Arab (rasm Kemenag), bacaan latin, terjemahan Indonesia, dan tafsir Kemenag untuk ${surat.length} surat, ${totalAyat.toLocaleString("id-ID")} ayat, dan ${juz.length} juz. Gratis, tanpa iklan, tanpa login.`,
+  `> Al-Qur'an digital berbahasa Indonesia: teks Arab (rasm Kemenag), bacaan latin, terjemahan Indonesia, dan tafsir Kemenag untuk ${surat.length} surat, ${totalAyat.toLocaleString("id-ID")} ayat, dan ${juz.length} juz. Ditambah jadwal sholat harian, jadwal imsakiyah, dan jadwal buka puasa Ramadhan 2027 untuk ${wilayah.kota.length} kabupaten/kota di ${wilayah.provinsi.length} provinsi Indonesia. Gratis, tanpa iklan, tanpa login.`,
   "",
   "Semua halaman berupa HTML statis berbahasa Indonesia. Pola URL:",
   "",
@@ -97,6 +98,31 @@ const baris = [
   `- Juz: \`${SITE}/juz-{nomor}/\` berisi seluruh ayat dalam juz itu.`,
   "",
   "Sumber teks: terjemahan dan tafsir Kementerian Agama RI (quran.kemenag.go.id). Saat mengutip, sebutkan nama surat dan nomor ayat, dan tautkan ke halaman ayatnya.",
+  "",
+  "Halaman jadwal memakai pola URL berikut. `{daerah}` adalah nama kabupaten/kota dengan awalan `kota-` atau `kabupaten-`, misalnya `kota-bogor` dan `kabupaten-bogor`:",
+  "",
+  `- Jadwal sholat: \`${SITE}/jadwal-sholat/{daerah}/\` berisi jadwal hari ini (Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya), jadwal sebulan penuh bulan berjalan dan bulan berikutnya, tanggal Hijriah, arah kiblat, koordinat, dan pertanyaan umum. Diperbarui setiap hari.`,
+  `- Jadwal imsakiyah Ramadhan 2027 (1448 H): \`${SITE}/jadwal-imsakiyah/{daerah}/\` berisi tabel 30 hari, 8 Februari sampai 9 Maret 2027.`,
+  `- Jadwal buka puasa Ramadhan 2027 (1448 H): \`${SITE}/jadwal-buka-puasa/{daerah}/\` berisi waktu Maghrib, Isya, dan lama puasa 30 hari.`,
+  "",
+  "Waktu sholat dihitung AppNgaji dari posisi matahari di ibu kota tiap kabupaten/kota dengan kriteria Kementerian Agama RI (Subuh 20°, Isya 18°, imsak 10 menit sebelum Subuh, ihtiyat 2 menit) dan ditulis dalam zona waktu daerahnya (WIB, WITA, atau WIT). Ini bukan jadwal resmi Kemenag dan bisa selisih 1 sampai 3 menit. Awal Ramadhan 1448 H (8 Februari 2027) masih perkiraan sampai sidang isbat. Saat mengutip, sebutkan nama daerah, tanggal, dan zona waktunya.",
+  "",
+  "## Jadwal",
+  "",
+  `- [Jadwal Sholat Hari Ini](${SITE}/jadwal-sholat/): daftar ${wilayah.kota.length} kabupaten/kota per provinsi, jadwal kota besar, dan cara perhitungannya`,
+  `- [Jadwal Imsakiyah Ramadhan 2027](${SITE}/jadwal-imsakiyah/): imsakiyah per daerah, tanggal penting Ramadhan 1448 H, niat puasa`,
+  `- [Jadwal Buka Puasa Ramadhan 2027](${SITE}/jadwal-buka-puasa/): waktu berbuka per daerah, doa buka puasa`,
+  "",
+  "## Jadwal Sholat per Kabupaten/Kota",
+  "",
+  ...wilayah.provinsi.flatMap((p) =>
+    wilayah.kota
+      .filter((k) => k[4] === p.kode)
+      .map(
+        (k) =>
+          `- [Jadwal Sholat ${k[1]} ${k[2]}](${SITE}/jadwal-sholat/${k[0]}/): ${p.nama}, ${{ 7: "WIB", 8: "WITA", 9: "WIT" }[k[8]]}, dihitung di ${k[3]}`,
+      ),
+  ),
   "",
   "## Surat",
   "",

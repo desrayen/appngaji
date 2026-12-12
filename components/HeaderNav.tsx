@@ -9,9 +9,19 @@ import { JUMLAH_JUZ, SURAT_RINGKAS } from "@/lib/ringkas";
 const surat = SURAT_RINGKAS.map(([slug, nama, arti]) => ({ slug, nama, arti }));
 const jumlahJuz = JUMLAH_JUZ;
 
+/** Menu utama: satu-satunya pintu masuk ke halaman jadwal dari halaman Al-Qur'an. */
+const MENU = [
+  ["/", "Al-Qur'an"],
+  ["/jadwal-sholat/", "Jadwal Sholat"],
+  ["/jadwal-imsakiyah/", "Imsakiyah"],
+  ["/jadwal-buka-puasa/", "Buka Puasa"],
+] as const;
+
 export default function HeaderNav() {
   const router = useRouter();
-  const Logo = usePathname() === "/" ? "h1" : "p";
+  const lokasi = usePathname();
+  const Logo = lokasi === "/" ? "h1" : "p";
+  const diJadwal = lokasi.startsWith("/jadwal-");
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const { session } = useAuth();
@@ -87,34 +97,48 @@ export default function HeaderNav() {
           )}
         </div>
       </div>
-      <div className="short-filter">
-        <select
-          className="filter-surat"
-          aria-label="Pilih surat"
-          value=""
-          onChange={(e) => e.target.value && router.push(e.target.value)}
-        >
-          <option value="">-- Pilih Surat ---</option>
-          {surat.map((s) => (
-            <option key={s.slug} value={`/${s.slug}/`} title={`Surat ${s.nama}`}>
-              {`${s.nama} (${s.arti})`}
-            </option>
-          ))}
-        </select>{" "}
-        <select
-          className="filter-juz"
-          aria-label="Pilih juz"
-          value=""
-          onChange={(e) => e.target.value && router.push(e.target.value)}
-        >
-          <option value="">-- Pilih Juz --</option>
-          {Array.from({ length: jumlahJuz }, (_, i) => i + 1).map((n) => (
-            <option key={n} value={`/juz-${n}/`} title={`Juz ${n}`}>
-              {`Juz ke-${n}`}
-            </option>
-          ))}
-        </select>
-      </div>
+      <nav className="menu-utama" aria-label="Menu utama">
+        {MENU.map(([href, label]) => (
+          <Link
+            key={href}
+            href={href}
+            prefetch={false}
+            aria-current={(href === "/" ? !diJadwal : lokasi.startsWith(href)) ? "page" : undefined}
+          >
+            {label}
+          </Link>
+        ))}
+      </nav>
+      {diJadwal ? null : (
+        <div className="short-filter">
+          <select
+            className="filter-surat"
+            aria-label="Pilih surat"
+            value=""
+            onChange={(e) => e.target.value && router.push(e.target.value)}
+          >
+            <option value="">-- Pilih Surat ---</option>
+            {surat.map((s) => (
+              <option key={s.slug} value={`/${s.slug}/`} title={`Surat ${s.nama}`}>
+                {`${s.nama} (${s.arti})`}
+              </option>
+            ))}
+          </select>{" "}
+          <select
+            className="filter-juz"
+            aria-label="Pilih juz"
+            value=""
+            onChange={(e) => e.target.value && router.push(e.target.value)}
+          >
+            <option value="">-- Pilih Juz --</option>
+            {Array.from({ length: jumlahJuz }, (_, i) => i + 1).map((n) => (
+              <option key={n} value={`/juz-${n}/`} title={`Juz ${n}`}>
+                {`Juz ke-${n}`}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
     </>
   );
 }

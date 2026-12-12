@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "lastmod": "node scripts/lastmod.mjs",
+    "jadwal": "node --experimental-strip-types scripts/jadwal.mts",
     "prebuild": "node scripts/lastmod.mjs",
     "build": "next build",
     "start": "next start"
