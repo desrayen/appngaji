@@ -58,6 +58,8 @@ juz.forEach((bagian, i) => {
   halaman.set(`/juz-${i + 1}/`, sidik(tplSlug, isi));
 });
 halaman.set("/program-appngaji/", tplProgram);
+halaman.set("/kebijakan-privasi/", sidik(read("app/kebijakan-privasi/page.tsx")));
+halaman.set("/syarat-ketentuan/", sidik(read("app/syarat-ketentuan/page.tsx")));
 
 // Bandingkan dengan catatan sebelumnya.
 const berkas = path.join(root, "data", "lastmod.json");

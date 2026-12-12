@@ -98,7 +98,7 @@ label[for=nav-trigger]{position:absolute;margin:auto;top:auto;right:0;z-index:12
 .copyright,.privasi a{font-size:.8em;color:#000a12;display:block}
 footer{display:block;border-top:1px solid #e6e7e7;height:48px}
 .copyright{float:left;line-height:48px}
-.privasi{text-align:right;line-height:48px}
+.privasi{text-align:right;line-height:2;padding:12px 0}
 .privasi a:hover{color:#036709}
 
 .page{margin-top:120px;margin-bottom:60px}

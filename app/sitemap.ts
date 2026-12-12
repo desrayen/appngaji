@@ -15,5 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...SURAT.map((s) => url(suratPath(s))),
     ...SURAT.flatMap((s) => Array.from({ length: s.ayat }, (_, i) => url(ayatPath(s, i + 1)))),
     url("/program-appngaji/"),
+    url("/kebijakan-privasi/"),
+    url("/syarat-ketentuan/"),
   ];
 }
