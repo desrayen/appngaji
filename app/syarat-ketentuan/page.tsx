@@ -32,7 +32,7 @@ export default function Page() {
           <p>
             Layanan diberikan apa adanya. Kami bisa mengubah fitur atau syarat ini sewaktu-waktu; perubahan diumumkan di halaman
             ini. Penggunaan data pribadi diatur dalam <a href="/kebijakan-privasi/">Kebijakan Privasi</a>. Kontak:{" "}
-            <a href="mailto:desrayen@gmail.com">desrayen@gmail.com</a>.
+            <a href="mailto:appngaji@gmail.com">appngaji@gmail.com</a>.
           </p>
         </div>
       </article>

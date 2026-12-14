@@ -40,12 +40,12 @@ export default function Page() {
           <h2>Menghapus data</h2>
           <p>
             Bookmark bisa dihapus kapan saja dari halaman <a href="/akun/">Akun Saya</a>. Untuk menghapus akun beserta seluruh
-            datanya, kirim email ke <a href="mailto:desrayen@gmail.com">desrayen@gmail.com</a> dari alamat email akun Anda;
+            datanya, kirim email ke <a href="mailto:appngaji@gmail.com">appngaji@gmail.com</a> dari alamat email akun Anda;
             kami hapus paling lambat 30 hari setelah permintaan diterima.
           </p>
           <h2>Kontak</h2>
           <p>
-            Pertanyaan tentang privasi bisa dikirim ke <a href="mailto:desrayen@gmail.com">desrayen@gmail.com</a>.
+            Pertanyaan tentang privasi bisa dikirim ke <a href="mailto:appngaji@gmail.com">appngaji@gmail.com</a>.
           </p>
         </div>
       </article>
