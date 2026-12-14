@@ -54,9 +54,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="wrap cf">
           <span className="copyright">{`Copyright © ${new Date().getFullYear()}.`}</span>
           <span className="privasi">
-            <Link href="/" prefetch={false}>
-              {SITE_NAME}
-            </Link>
             <Link href="/kebijakan-privasi/" prefetch={false}>
               Kebijakan Privasi
             </Link>
