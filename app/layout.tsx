@@ -57,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/kebijakan-privasi/" prefetch={false}>
               Kebijakan Privasi
             </Link>
+            {" & "}
             <Link href="/syarat-ketentuan/" prefetch={false}>
               Syarat &amp; Ketentuan
             </Link>
